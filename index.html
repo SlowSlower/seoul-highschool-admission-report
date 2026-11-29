@@ -274,6 +274,7 @@ tbody tr:last-child td{border-bottom:0}
 tbody tr:hover{background:#f7f9fd}
 td.school{font-weight:700;color:var(--ink);white-space:nowrap}
 td.school small{display:block;font-weight:500;color:var(--ink-3);font-size:12px;margin-top:3px;letter-spacing:0}
+td.loc span{display:block;white-space:nowrap;color:var(--ink-3);font-size:12px;margin-top:2px}
 .num-cell{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
 .rate{font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand)}
 .rank{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--brand-2);border-radius:4px;padding:1px 5px;margin-left:5px;vertical-align:1px}
@@ -352,17 +353,33 @@ footer li{margin-bottom:4px}
 
 /* ── Print ──────────────────────────── */
 @media print{
-  @page{margin:14mm 12mm}
-  body{background:#fff;font-size:10.5pt;line-height:1.6;color:#000}
+  @page{margin:13mm 11mm}
+  body{background:#fff;font-size:9.6pt;line-height:1.55;color:#000}
   .toc,.print-btn,.hero::after{display:none!important}
+  /* keep text readable when the printer drops background colours */
+  .hero p.lead strong{color:#000!important}
+  .rank,.badge.pick,.gbar,.bar span,.tag{background:none!important;color:#000!important}
+  .rank,.badge.pick{border:1px solid #666;font-weight:700}
+  .gbar,.bar span{border:1px solid #666}
+  .tag{border:1px solid currentColor}
+  .chip{color:#000!important;background:none!important;border:1px solid #aaa}
+  .callout,.callout.warn,.callout.good{background:none!important;border:1px solid #888}
+  .card,.school-card{padding:10pt 12pt}
   .hero{background:none!important;color:#000;padding:0 0 12pt;border-bottom:2px solid #000}
   .hero .eyebrow{color:#333;border-color:#999;background:none}
   .hero p.lead{color:#222}
   .chip{color:#222;background:#f2f2f2;border-color:#ccc}
   .hero-note{color:#444;border-top-color:#ccc}
   .card,.table-scroll,.school-card,.callout{box-shadow:none!important}
-  section{page-break-inside:auto;margin-bottom:18pt}
+  section{page-break-inside:auto;margin-bottom:14pt}
+  h1{font-size:19pt}h2{font-size:14.5pt}h3{font-size:11.5pt}h4{font-size:10pt}
   h2,h3,h4{page-break-after:avoid}
+  .sec-head{margin-bottom:8pt}
+  .hero{padding-bottom:8pt}
+  .stats{-webkit-print-color-adjust:exact}
+  .pro-con{page-break-inside:auto;gap:8pt}
+  ul.clean li{font-size:9.2pt;margin-bottom:5pt;line-height:1.5}
+  .hero p.lead{font-size:9.5pt;line-height:1.6}
   .card,.school-card,.table-scroll,.callout,.pro-con,.bar{page-break-inside:avoid}
   .tldr .card{border-left-width:3px}
   table{min-width:0;font-size:9pt}
@@ -528,7 +545,7 @@ footer li{margin-bottom:4px}
         <tbody>
           <tr>
             <td class="school">숭의여고<small>과학중점</small></td>
-            <td>사립 여고<br>동작구 대방동</td>
+            <td class="loc">사립 여고<span>동작구 대방동</span></td>
             <td class="num-cell">약 223명<br><span style="color:var(--brand-2)">약 22명</span></td>
             <td class="rate">47.6%<span class="rank gold">동작 1위</span></td>
             <td>여고 중 최대 규모, 과목 선택권이 학군 내 최다 수준. 이과·균형형 수시 1순위.</td>
@@ -536,7 +553,7 @@ footer li{margin-bottom:4px}
           </tr>
           <tr>
             <td class="school">미림여고<small>일반고</small></td>
-            <td>사립 여고<br>관악구 신림동</td>
+            <td class="loc">사립 여고<span>관악구 신림동</span></td>
             <td class="num-cell">약 155명<br><span style="color:var(--brand-2)">약 16명</span></td>
             <td class="rate">57.5%<span class="rank">관악 2위</span></td>
             <td>43년 연속 서울대 배출. 소수정예 밀착 학종 관리, 진학 프로그램이 촘촘.</td>
@@ -544,7 +561,7 @@ footer li{margin-bottom:4px}
           </tr>
           <tr>
             <td class="school">서울문영여고<small>일반고</small></td>
-            <td>사립 여고<br>관악구 봉천동</td>
+            <td class="loc">사립 여고<span>관악구 봉천동</span></td>
             <td class="num-cell">약 182명<br><span style="color:var(--brand-2)">약 18명</span></td>
             <td class="rate">49.5%</td>
             <td>자사고·특목고 지망생 유입으로 면학 분위기 최상. 영재학급·MY연구소 등 학종 프로그램 풍부.</td>
@@ -552,7 +569,7 @@ footer li{margin-bottom:4px}
           </tr>
           <tr>
             <td class="school">당곡고<small>자공고 · AI 중점</small></td>
-            <td>공립 공학<br>관악구 봉천동</td>
+            <td class="loc">공립 공학<span>관악구 봉천동</span></td>
             <td class="num-cell">약 240명대<br><span style="color:var(--brand-2)">약 24명</span></td>
             <td class="rate">—<span style="font-weight:500;color:var(--ink-3);font-size:12px"> (학군 최대 규모)</span></td>
             <td>전교생 700명대. 5등급제 1·2등급 인원 폭이 가장 넓어 공학에서 내신·세특을 안정적으로 챙기기 전략적.</td>
@@ -560,7 +577,7 @@ footer li{margin-bottom:4px}
           </tr>
           <tr>
             <td class="school">광신고<small>공학</small></td>
-            <td>사립 공학<br>관악구 신림동</td>
+            <td class="loc">사립 공학<span>관악구 신림동</span></td>
             <td class="num-cell">약 160명대<br><span style="color:var(--brand-2)">약 16명</span></td>
             <td class="rate">58.0%<span class="rank">관악 1위</span></td>
             <td>공학 전환 후 관악구 4년제 진학률 1위. 수행평가 비중 40~50%로 성실한 학생이 내신 챙기기 유리.</td>
@@ -568,7 +585,7 @@ footer li{margin-bottom:4px}
           </tr>
           <tr>
             <td class="school">흑석고<small>2026.3 개교 · 참고</small></td>
-            <td>공립 공학<br>동작구 흑석동</td>
+            <td class="loc">공립 공학<span>동작구 흑석동</span></td>
             <td class="num-cell">신입생 210명<br><span style="color:var(--ink-3)">8학급</span></td>
             <td class="rate">—<span style="font-weight:500;color:var(--ink-3);font-size:12px"> (신설)</span></td>
             <td>신축·적정 규모, 상도동 인접. 향후 입결 추이를 지켜볼 만한 학교.</td>
