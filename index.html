@@ -232,11 +232,11 @@ footer li{margin-bottom:5px;color:var(--slate)}
 .print-run{display:none}
 
 /* ── 반응형 ────────────────────────────────── */
-@media (max-width:900px){
+@media screen and (max-width:900px){
   .kpi.c4,.kpi.c6{grid-template-columns:repeat(3,minmax(0,1fr))}
   .kpi > div{border-bottom:1px solid var(--rule-2)}
 }
-@media (max-width:760px){
+@media screen and (max-width:760px){
   body{font-size:15.5px;line-height:1.76}
   .page{border-inline:0}
   :root{--gutter:min(100% - 32px, 880px)}
@@ -265,15 +265,6 @@ footer li{margin-bottom:5px;color:var(--slate)}
   .nav,.print-btn,.term-tip{display:none!important}
   a{color:#000;border-bottom:0;text-decoration:none}
 
-  /* 러닝 헤더·푸터 */
-  .print-run{
-    display:flex;position:fixed;left:0;right:0;height:8mm;
-    justify-content:space-between;align-items:center;
-    font-size:7.6pt;letter-spacing:.04em;color:#555;
-  }
-  .print-run.top{top:-14mm;border-bottom:.5pt solid #999}
-  .print-run.bot{bottom:-14mm;border-top:.5pt solid #999}
-
   /* 표지 */
   .cover{padding:0;break-after:page;page-break-after:always}
   .doc-line{border-top:1.5pt solid #0f2342;border-bottom:.5pt solid #999;padding-bottom:2mm;margin-bottom:14mm;font-size:7.8pt}
@@ -291,7 +282,7 @@ footer li{margin-bottom:5px;color:var(--slate)}
 
   /* 섹션 */
   section{margin-bottom:8mm}
-  .sec-head{border-top:1.2pt solid #0f2342;padding-top:3mm;margin-bottom:4mm;grid-template-columns:10mm 1fr;gap:0 4mm}
+  .sec-head{border-top:1.2pt solid #0f2342;padding-top:3mm;margin-bottom:4mm;grid-template-columns:10mm 1fr;gap:0 4mm;break-inside:avoid;page-break-inside:avoid;break-after:avoid;page-break-after:avoid}
   .sec-num{font-size:16pt;color:#0f2342}
   .sec-kicker{font-size:7pt;color:#555}
   h2{font-size:14pt;margin-bottom:2mm}
@@ -318,8 +309,10 @@ footer li{margin-bottom:5px;color:var(--slate)}
   .panel.accent-top{border-top:1pt solid #0f2342}
   .note{background:#fff!important;border:.5pt solid #777;border-left:2pt solid #0f2342;padding:2.5mm 3.5mm;font-size:8.8pt;break-inside:avoid;page-break-inside:avoid}
   .note.caution{border-left:2pt solid #8a3324}
-  .kpi{border:.5pt solid #999;break-inside:avoid;page-break-inside:avoid}
-  .kpi > div{border-right:.5pt solid #999;border-bottom:.5pt solid #999;padding:2.5mm 3mm}
+  .kpi{display:table;table-layout:fixed;width:100%;border:.5pt solid #999;break-inside:avoid;page-break-inside:avoid}
+  .kpi.c2,.kpi.c3,.kpi.c4,.kpi.c6{display:table}
+  .kpi > div{display:table-cell;vertical-align:top;border-right:.5pt solid #999;border-bottom:0;padding:2.5mm 3mm}
+  .kpi > div:last-child{border-right:0}
   .kpi b{font-size:11pt;color:#0f2342}
   .kpi span{font-size:7.4pt;color:#444}
   ul.clean li,ul.num li{font-size:8.8pt;margin-bottom:1.5mm;color:#1a1a1a}
@@ -1273,15 +1266,6 @@ footer li{margin-bottom:5px;color:var(--slate)}
   </div>
 </footer>
 
-</div>
-
-<div class="print-run top" aria-hidden="true">
-  <span>동작·관악 고입과 2028 대입 개편 분석 보고서 · 제2판</span>
-  <span>ADM-2026-1130-02</span>
-</div>
-<div class="print-run bot" aria-hidden="true">
-  <span>기준 시점 2026. 11. 30. · 2028 대입 개편 적용 세대</span>
-  <span>이승원</span>
 </div>
 
 <script>
