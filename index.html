@@ -3,534 +3,512 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>동작·관악 고입과 2028 대입 분석 보고서 | 미림여고 · 9학군 vs 8학군 · 수시·정시 구조</title>
-<meta name="description" content="서울 동작·관악구 거주 초6 여학생 학부모를 위한 고입·대입 분석 보고서. 미림여자고등학교 집중 분석, 동작·관악 9학군 추천 고교 비교, 동작·관악 vs 반포·서초 유불리, 서울 상위 11개 대학 수시·정시 구조와 시험 차이.">
+<title>동작·관악 고입과 2028 대입 개편 분석 보고서 (2판) | 미림여고 · 9학군 vs 8학군 · 수시·정시 구조 · 5등급제</title>
+<meta name="description" content="서울 동작·관악구 거주 초6 여학생 학부모를 위한 고입·대입 분석 보고서. 미림여자고등학교 분석, 동작·관악 9학군 추천 고교 비교, 반포·서초(8학군) 유불리, 서울 상위 11개 대학 수시·정시 구조, 2028학년도 연간 일정과 수시 납치, 대학권역별 지역 쏠림, 고교 블라인드 평가의 역설, 내신 5등급제 전후 비교와 성취도 판별법, 입시 용어 해설.">
 <meta name="author" content="이승원">
-<meta property="og:title" content="동작·관악 고입과 2028 대입 분석 보고서">
-<meta property="og:description" content="미림여고 집중 분석 · 9학군 추천 고교 5개교 비교 · 반포(8학군)와의 유불리 · 서울 상위 11개 대학 수시·정시 구조">
+<meta property="og:title" content="동작·관악 고입과 2028 대입 개편 분석 보고서 (2판)">
+<meta property="og:description" content="미림여고 분석 · 9학군 추천 고교 · 반포(8학군) 유불리 · 수시·정시 구조와 연간 일정 · 지역 쏠림과 블라인드의 역설 · 5등급제 전후 비교">
 <meta property="og:type" content="article">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230f2342'/><rect x='7' y='9' width='18' height='2' fill='%23ffffff'/><rect x='7' y='15' width='18' height='2' fill='%23ffffff'/><rect x='7' y='21' width='11' height='2' fill='%23ffffff'/></svg>">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
 :root{
-  --ink:#101828;
-  --ink-2:#344054;
-  --ink-3:#667085;
-  --line:#e4e7ec;
-  --line-2:#d0d5dd;
-  --bg:#f5f6f8;
+  --navy:#0f2342;
+  --navy-2:#1c3a63;
+  --navy-3:#2c5482;
+  --ink:#1a2433;
+  --slate:#4d5a6b;
+  --muted:#7a8492;
+  --rule:#d8dee6;
+  --rule-2:#e7ebf0;
+  --rule-3:#f0f2f5;
+  --tint:#f6f7f9;
   --paper:#ffffff;
-  --brand:#1d3557;
-  --brand-2:#2f5da8;
-  --brand-soft:#eef3fb;
-  --accent:#b4532a;
-  --accent-soft:#fdf3ee;
-  --good:#0f766e;
-  --good-soft:#ecfdf7;
-  --warn:#a16207;
-  --warn-soft:#fefce8;
-  --radius:16px;
-  --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
-  --max:1080px;
+  --bg:#eceef1;
+  --accent:#8a3324;
+  --max:1000px;
+  --gutter:min(100% - 56px, 880px);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%}
 body{
   margin:0;
   background:var(--bg);
   color:var(--ink);
   font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
   font-size:16px;
-  line-height:1.75;
-  letter-spacing:-0.011em;
+  line-height:1.78;
+  letter-spacing:-0.008em;
   -webkit-font-smoothing:antialiased;
   word-break:keep-all;
   overflow-wrap:break-word;
 }
-a{color:var(--brand-2);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{width:min(100% - 40px, var(--max));margin-inline:auto}
-
-/* ── Hero ───────────────────────────── */
-.hero{
-  position:relative;
-  background:
-    radial-gradient(1200px 420px at 85% -10%, rgba(47,93,168,.35), transparent 65%),
-    radial-gradient(900px 400px at 0% 110%, rgba(180,83,42,.20), transparent 60%),
-    linear-gradient(160deg,#14213c 0%, #1d3557 55%, #223f66 100%);
-  color:#fff;
-  padding:clamp(44px,7vw,84px) 0 clamp(34px,5vw,56px);
-  overflow:hidden;
-}
-.hero::after{
-  content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
-  background-size:44px 44px;
-  mask-image:linear-gradient(180deg,rgba(0,0,0,.7),transparent 75%);
-}
-.hero .wrap{position:relative;z-index:1}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
-  font-size:13px;font-weight:600;letter-spacing:.02em;
-  color:#cfe0ff;
-  background:rgba(255,255,255,.10);
-  border:1px solid rgba(255,255,255,.18);
-  border-radius:999px;padding:6px 14px;
-  backdrop-filter:blur(4px);
-}
-h1{
-  font-size:clamp(28px,4.6vw,46px);
-  line-height:1.25;
-  letter-spacing:-0.035em;
-  font-weight:800;
-  margin:20px 0 14px;
-}
-.hero p.lead{
-  margin:0;
-  max-width:47em;
-  color:#d6e2f5;
-  font-size:clamp(15px,1.6vw,17.5px);
-  line-height:1.8;
-}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.chip{
-  font-size:13px;font-weight:600;color:#e8f0ff;
-  background:rgba(255,255,255,.09);
-  border:1px solid rgba(255,255,255,.16);
-  border-radius:8px;padding:6px 12px;
-}
-.hero-note{
-  margin-top:28px;padding-top:18px;
-  border-top:1px solid rgba(255,255,255,.14);
-  font-size:13px;color:#afc2dd;
-  display:flex;flex-wrap:wrap;gap:6px 18px;
-}
-
-/* ── Nav ────────────────────────────── */
-.toc{
-  position:sticky;top:0;z-index:40;
-  background:rgba(255,255,255,.92);
-  backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--line);
-  box-shadow:0 1px 0 rgba(16,24,40,.02);
-}
-.toc-inner{
-  display:flex;align-items:center;gap:6px;
-  overflow-x:auto;overflow-y:hidden;
-  scrollbar-width:none;
-  padding:10px 0;
-}
-.toc-inner::-webkit-scrollbar{display:none}
-.toc a{
-  flex:0 0 auto;
-  font-size:14px;font-weight:600;color:var(--ink-2);
-  padding:7px 13px;border-radius:8px;
-  border:1px solid transparent;white-space:nowrap;
-}
-.toc a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
-.toc a[aria-current="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
-.toc .num{font-variant-numeric:tabular-nums;color:inherit;opacity:.6;margin-right:5px}
-.print-btn{
-  margin-left:auto;flex:0 0 auto;
-  font:inherit;font-size:13px;font-weight:600;
-  color:var(--ink-2);background:#fff;
-  border:1px solid var(--line-2);border-radius:8px;
-  padding:6px 12px;cursor:pointer;
-}
-.print-btn:hover{background:var(--brand-soft);border-color:#b9c7e2;color:var(--brand)}
-
-/* ── Layout ─────────────────────────── */
-main{padding:clamp(28px,4vw,52px) 0 24px}
-section{margin-bottom:clamp(36px,5vw,64px);scroll-margin-top:74px}
-.sec-head{margin-bottom:22px}
-.sec-kicker{
-  display:inline-flex;align-items:center;gap:8px;
-  font-size:12.5px;font-weight:700;letter-spacing:.08em;
-  color:var(--brand-2);text-transform:uppercase;
-  margin-bottom:8px;
-}
-.sec-kicker::before{content:"";width:18px;height:2px;background:var(--brand-2);border-radius:2px}
-h2{
-  font-size:clamp(22px,3vw,30px);
-  line-height:1.3;letter-spacing:-0.03em;font-weight:800;
-  margin:0 0 8px;
-}
-.sec-head p{margin:0;color:var(--ink-3);font-size:15px;max-width:52em}
-h3{
-  font-size:19px;line-height:1.4;letter-spacing:-0.02em;font-weight:700;
-  margin:32px 0 12px;
-}
-h4{font-size:16px;font-weight:700;margin:0 0 8px;letter-spacing:-0.015em}
-p{margin:0 0 14px}
+.page{max-width:var(--max);margin:0 auto;background:var(--paper);border-inline:1px solid #dfe3e8}
+.wrap{width:var(--gutter);margin-inline:auto}
+a{color:var(--navy-2);text-decoration:none;border-bottom:1px solid rgba(28,58,99,.28)}
+a:hover{border-bottom-color:var(--navy-2)}
+p{margin:0 0 15px}
 p:last-child{margin-bottom:0}
-strong{font-weight:700;color:var(--ink)}
-em{font-style:normal;color:var(--accent);font-weight:700}
+strong{font-weight:700;color:var(--navy)}
+em{font-style:normal;font-weight:700;color:var(--navy)}
+small{font-size:12.5px}
 
-/* ── Cards ──────────────────────────── */
-.card{
-  background:var(--paper);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  box-shadow:var(--shadow);
-  padding:clamp(18px,2.6vw,28px);
+/* ── 문서 표지·머리 ─────────────────────────── */
+.cover{padding:38px 0 0}
+.doc-line{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;
+  border-top:2px solid var(--navy);border-bottom:1px solid var(--rule);
+  padding:9px 0;margin-bottom:30px;
+  font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
 }
-.grid{display:grid;gap:16px}
+.doc-line b{color:var(--navy);font-weight:700}
+.cover .vol{font-size:12px;letter-spacing:.1em;color:var(--muted);font-weight:600;margin-bottom:14px}
+.cover h1{
+  font-size:clamp(26px,3.5vw,37px);line-height:1.32;letter-spacing:-0.025em;
+  font-weight:700;color:var(--navy);margin:0 0 14px;
+}
+.cover .sub{
+  font-size:16px;color:var(--slate);line-height:1.75;max-width:44em;margin:0 0 26px;
+}
+table.meta{width:100%;border-collapse:collapse;font-size:13.5px;margin-bottom:30px}
+table.meta th,table.meta td{border:1px solid var(--rule);padding:9px 14px;text-align:left;vertical-align:top}
+table.meta th{
+  background:var(--tint);color:var(--navy);font-weight:700;font-size:12px;
+  letter-spacing:.05em;white-space:nowrap;width:84px;
+}
+table.meta td{color:var(--slate)}
+
+/* ── 차례 ───────────────────────────────────── */
+.toc-block{border-top:1px solid var(--rule);padding-top:24px;margin-bottom:36px}
+.toc-title{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.toc-list{list-style:none;margin:0;padding:0;columns:2;column-gap:44px}
+.toc-list li{break-inside:avoid;border-bottom:1px dotted var(--rule);padding:7px 0;font-size:14px;display:flex;gap:12px}
+.toc-list .tnum{color:var(--muted);font-variant-numeric:tabular-nums;min-width:30px;flex:0 0 auto}
+.toc-list a{border-bottom:0;color:var(--ink);display:flex;gap:12px;width:100%}
+.toc-list a:hover{color:var(--navy-2)}
+.toc-list .tsec{color:var(--muted);margin-left:auto;font-size:12.5px}
+
+/* ── 상단 내비게이션 ────────────────────────── */
+.nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);border-bottom:1px solid var(--rule);backdrop-filter:blur(6px)}
+.nav .wrap{display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none;padding:8px 0}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav a{
+  flex:0 0 auto;font-size:12.5px;font-weight:600;color:var(--slate);
+  padding:6px 10px;border:1px solid transparent;white-space:nowrap;border-bottom:0;
+}
+.nav a:hover{color:var(--navy);background:var(--tint)}
+.nav a[aria-current="true"]{color:#fff;background:var(--navy);border-color:var(--navy)}
+.nav a .num{font-variant-numeric:tabular-nums;opacity:.62;margin-right:4px}
+.print-btn{
+  margin-left:auto;flex:0 0 auto;font:inherit;font-size:12px;font-weight:600;letter-spacing:.02em;
+  color:var(--slate);background:#fff;border:1px solid var(--rule);padding:5px 12px;cursor:pointer;
+}
+.print-btn:hover{background:var(--tint);color:var(--navy);border-color:#b9c2cd}
+
+/* ── 본문 ───────────────────────────────────── */
+main{padding:clamp(30px,4vw,54px) 0 40px}
+section{margin-bottom:clamp(40px,5vw,68px);scroll-margin-top:56px}
+.sec-head{border-top:2px solid var(--navy);padding-top:16px;margin-bottom:26px;display:grid;grid-template-columns:58px 1fr;gap:0 18px;align-items:start}
+.sec-num{font-size:32px;font-weight:700;line-height:1.05;color:var(--navy);letter-spacing:-.04em;font-variant-numeric:tabular-nums;padding-top:2px}
+.sec-kicker{font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+h2{font-size:clamp(20px,2.5vw,25px);line-height:1.38;letter-spacing:-0.022em;font-weight:700;color:var(--navy);margin:0 0 8px}
+.sec-head p{margin:0;font-size:14.5px;color:var(--slate);max-width:56em}
+h3{font-size:17px;line-height:1.5;font-weight:700;letter-spacing:-0.014em;color:var(--navy);margin:34px 0 12px;padding-bottom:7px;border-bottom:1px solid var(--rule-2)}
+h3 .n{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums;margin-right:9px;font-size:15px}
+h4{font-size:14.5px;font-weight:700;color:var(--navy);margin:0 0 8px;letter-spacing:-0.01em}
+.lead-in{font-size:15px;color:var(--slate)}
+
+/* 목록 */
+ul.clean{list-style:none;margin:0;padding:0}
+ul.clean li{position:relative;padding-left:15px;margin-bottom:8px;font-size:15px;color:var(--slate);line-height:1.75}
+ul.clean li:last-child{margin-bottom:0}
+ul.clean li::before{content:"";position:absolute;left:0;top:.78em;width:5px;height:5px;background:var(--navy-3)}
+ul.num{list-style:none;margin:0;padding:0;counter-reset:li}
+ul.num li{position:relative;padding-left:26px;margin-bottom:10px;font-size:15px;color:var(--slate);line-height:1.75}
+ul.num li:last-child{margin-bottom:0}
+ul.num li::before{
+  counter-increment:li;content:counter(li) ".";
+  position:absolute;left:0;top:0;font-size:14px;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;
+}
+
+/* 패널 */
+.panel{border:1px solid var(--rule);background:var(--paper);padding:20px 24px}
+.panel + .panel{margin-top:14px}
+.panel.tint{background:var(--tint)}
+.panel.accent-top{border-top:2px solid var(--navy)}
+.grid{display:grid;gap:14px}
 .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
-.g-hero{grid-template-columns:repeat(2,minmax(0,1fr))}
+.panel h4{border:0;padding:0}
 
-.tldr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.tldr .card{padding:20px 22px;border-left:3px solid var(--brand-2)}
-.tldr .card:nth-child(2){border-left-color:#0f766e}
-.tldr .card:nth-child(3){border-left-color:#b4532a}
-.tldr .card:nth-child(4){border-left-color:#7c3aed}
-.tldr h4{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-3);letter-spacing:0}
-.tldr h4 .ico{font-size:16px}
-.tldr p{font-size:15px;color:var(--ink-2);margin:0}
+/* 주석 상자 */
+.note{border-left:2px solid var(--navy);background:#f7f9fb;padding:14px 18px;margin:18px 0;font-size:14.5px;line-height:1.75;color:var(--slate)}
+.note b,.note strong{color:var(--navy)}
+.note.caution{border-left-color:var(--accent);background:#fbf7f6}
+.note.caution b,.note.caution strong{color:var(--accent)}
 
-/* stat strip */
-.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;overflow:hidden;padding:0}
-.stat{padding:18px 12px;text-align:center;border-right:1px solid var(--line)}
-.stat:last-child{border-right:0}
-.stat b{display:block;font-size:clamp(18px,2.3vw,24px);font-weight:800;letter-spacing:-0.03em;color:var(--brand);font-variant-numeric:tabular-nums;line-height:1.2}
-.stat > span{display:block;font-size:12px;color:var(--ink-3);margin-top:5px;line-height:1.45}
-.stat .rank{display:inline-block;font-size:10.5px;color:#fff;background:var(--brand-2);border-radius:4px;padding:0 4px;margin:4px 0 0;vertical-align:0}
+/* 수치 스트립 */
+.kpi{display:grid;border:1px solid var(--rule);background:#fff;margin:16px 0}
+.kpi.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kpi.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.kpi.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpi.c6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.kpi > div{padding:15px 16px;border-right:1px solid var(--rule-2);border-bottom:1px solid var(--rule-2)}
+.kpi > div:last-child{border-right:0}
+.kpi b{display:block;font-size:21px;line-height:1.25;font-weight:700;color:var(--navy);letter-spacing:-0.025em;font-variant-numeric:tabular-nums}
+.kpi span{display:block;font-size:12px;line-height:1.5;color:var(--muted);margin-top:4px}
 
-/* feature lists */
-ul.clean{list-style:none;margin:0;padding:0}
-ul.clean li{
-  position:relative;padding-left:20px;margin-bottom:10px;
-  font-size:15px;color:var(--ink-2);line-height:1.75;
+/* 표 */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--rule);background:#fff;margin:14px 0;-webkit-overflow-scrolling:touch}
+table.data{border-collapse:collapse;width:100%;font-size:14px;min-width:580px}
+table.data caption{caption-side:top;text-align:left;font-size:12.5px;font-weight:600;color:var(--slate);padding:11px 15px;border-bottom:1px solid var(--rule);background:#fbfcfd}
+table.data th,table.data td{border-bottom:1px solid var(--rule-2);padding:10px 14px;text-align:left;vertical-align:top;line-height:1.62}
+table.data thead th,table.data th.hd{
+  background:#f2f4f7;color:var(--navy);font-size:12px;font-weight:700;letter-spacing:.04em;
+  border-bottom:1px solid var(--rule);white-space:nowrap;
 }
-ul.clean li:last-child{margin-bottom:0}
-ul.clean li::before{
-  content:"";position:absolute;left:2px;top:.72em;
-  width:6px;height:6px;border-radius:50%;background:var(--brand-2);
-}
-ul.check li::before{
-  content:"✓";background:none;color:var(--good);
-  left:0;top:0;width:auto;height:auto;border-radius:0;
-  font-weight:800;font-size:13px;
-}
-ul.check li{padding-left:22px}
-ul.warn li::before{
-  content:"!";background:none;color:var(--accent);
-  left:1px;top:0;width:auto;height:auto;border-radius:0;
-  font-weight:800;font-size:14px;
-}
-ul.warn li{padding-left:22px}
+table.data tbody tr:last-child td,table.data tbody tr:last-child th{border-bottom:0}
+table.data tr.grp th{background:#eef1f5;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);border-bottom:1px solid var(--rule)}
+table.data td.k,table.data th.k{font-weight:700;color:var(--navy);white-space:nowrap}
+table.data td.n,table.data th.n{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+table.data td.c,table.data th.c{text-align:center}
+table.data td.s{font-size:13px;color:var(--muted)}
+table.data .nowrap{white-space:nowrap}
+.tb-note{font-size:12.5px;color:var(--muted);line-height:1.7;margin:8px 0 0}
+.tb-note b{color:var(--slate)}
 
-.pro-con{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.pro-con .card.pros{border-top:3px solid var(--good)}
-.pro-con .card.cons{border-top:3px solid var(--accent)}
-.card-title{display:flex;align-items:center;gap:8px;margin-bottom:14px}
-.card-title .tag{
-  font-size:11.5px;font-weight:700;letter-spacing:.04em;
-  padding:3px 9px;border-radius:6px;
+/* 등급 스케일 */
+.scale{margin:16px 0 6px}
+.scale-row + .scale-row{margin-top:14px}
+.scale-label{display:flex;justify-content:space-between;gap:12px;font-size:12.5px;font-weight:600;color:var(--slate);margin-bottom:5px}
+.scale-label b{color:var(--navy);font-weight:700}
+.scale-bar{display:flex;height:34px;border:1px solid var(--rule);background:#fff}
+.scale-bar span{display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;border-right:1px solid rgba(255,255,255,.7);overflow:hidden;white-space:nowrap;color:#fff}
+.scale-bar span:last-child{border-right:0}
+.scale-bar span i{font-style:normal;font-variant-numeric:tabular-nums}
+.s1{background:#0f2342}.s2{background:#1f4472}.s3{background:#38659b}.s4{background:#5785b8}.s5{background:#7ba2c9;color:#0f2342}
+.s6{background:#a3bfd8;color:#0f2342}.s7{background:#c2d5e6;color:#0f2342}.s8{background:#dce6f0;color:#0f2342}.s9{background:#eef3f8;color:#1a2433}
+
+/* 용어 (점선 밑줄 + 팝업) */
+.term{
+  border-bottom:1px dotted #8d98a6;
+  cursor:help;
+  padding-bottom:1px;
 }
-.tag.pros{background:var(--good-soft);color:var(--good)}
-.tag.cons{background:var(--accent-soft);color:var(--accent)}
-
-/* callout */
-.callout{
-  border-radius:12px;padding:16px 20px;font-size:15px;line-height:1.75;
-  background:var(--brand-soft);border:1px solid #d6e2f5;color:#1c3352;
-  margin:18px 0;
+.term:hover,.term:focus{background:#f2f5f9;border-bottom-color:var(--navy);outline:none}
+.term:focus-visible{outline:1px solid var(--navy-2);outline-offset:2px}
+.term-tip{
+  position:fixed;z-index:200;pointer-events:none;
+  max-width:min(340px,calc(100vw - 24px));
+  background:#fff;border:1px solid var(--navy);border-top-width:2px;
+  padding:10px 13px 11px;color:var(--ink);
+  font-size:13px;line-height:1.62;letter-spacing:-0.005em;
+  box-shadow:0 10px 26px rgba(15,35,66,.16);
 }
-.callout.warn{background:var(--warn-soft);border-color:#f2e3b3;color:#5c4a12}
-.callout.good{background:var(--good-soft);border-color:#c7ece2;color:#0b4f45}
-.callout b{color:inherit}
+.term-tip-h{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--navy);margin-bottom:4px;text-transform:uppercase}
+.term-tip-b{display:block;color:var(--slate)}
 
-/* ── Tables ─────────────────────────── */
-.table-scroll{
-  overflow-x:auto;
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  background:var(--paper);
-  box-shadow:var(--shadow);
-  -webkit-overflow-scrolling:touch;
-}
-table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:640px}
-caption{
-  caption-side:top;text-align:left;
-  font-size:13px;font-weight:600;color:var(--ink-3);
-  padding:14px 18px 0;
-}
-th,td{padding:13px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
-thead th{
-  background:#f8f9fb;
-  font-size:12.5px;font-weight:700;color:var(--ink-2);
-  letter-spacing:.01em;white-space:nowrap;
-  border-bottom:1px solid var(--line-2);
-  position:sticky;top:0;
-}
-tbody tr:nth-child(even){background:#fcfcfd}
-tbody tr:last-child td{border-bottom:0}
-tbody tr:hover{background:#f7f9fd}
-td.school{font-weight:700;color:var(--ink);white-space:nowrap}
-td.school small{display:block;font-weight:500;color:var(--ink-3);font-size:12px;margin-top:3px;letter-spacing:0}
-td.loc span{display:block;white-space:nowrap;color:var(--ink-3);font-size:12px;margin-top:2px}
-.num-cell{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
-.rate{font-variant-numeric:tabular-nums;font-weight:700;color:var(--brand)}
-.rank{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--brand-2);border-radius:4px;padding:1px 5px;margin-left:5px;vertical-align:1px}
-.rank.gold{background:#b8860b}
-.rank.gray{background:#98a2b3}
-.nowrap{white-space:nowrap}
-.tb-note{font-size:12.5px;color:var(--ink-3);margin-top:10px;line-height:1.65}
-.tb-note b{color:var(--ink-2)}
+/* 용어집 */
+.glossary{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.glossary .gl{padding:11px 0;border-bottom:1px solid var(--rule-2);break-inside:avoid}
+.glossary dt{font-size:14.5px;font-weight:700;color:var(--navy)}
+.glossary dt .en{font-weight:500;color:var(--muted);font-size:12px;margin-left:6px;letter-spacing:0}
+.glossary dd{margin:4px 0 0;font-size:13.5px;line-height:1.68;color:var(--slate)}
+.glossary .gl:target{background:#f5f8fc}
+.gl-hint{font-size:13px;color:var(--muted);margin:0 0 18px}
 
-/* ratio bar */
-.bar{display:flex;height:38px;border-radius:10px;overflow:hidden;border:1px solid var(--line-2);margin:6px 0 8px;font-size:12.5px;font-weight:700;color:#fff}
-.bar span{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
-.bar .b1{background:linear-gradient(135deg,#2f5da8,#3f78cf)}
-.bar .b2{background:linear-gradient(135deg,#1d3557,#2b4a76)}
-.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink-3)}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:0}
-.govisual{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:10px 0 6px}
-.gbar{border-radius:8px;padding:12px 8px;text-align:center;color:#fff;font-size:12px;line-height:1.4}
-.gbar b{display:block;font-size:15px;font-weight:800;letter-spacing:-.02em}
-.g1{background:#0f766e}.g2{background:#2f5da8}.g3{background:#5b6b8c}.g4{background:#8a93a8}.g5{background:#c0c6d4;color:#344054}
+/* 푸터 */
+footer{border-top:2px solid var(--navy);padding:26px 0 44px;font-size:13px;color:var(--slate);line-height:1.8}
+footer h5{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin:0 0 10px}
+footer ul{margin:0 0 20px;padding-left:16px}
+footer li{margin-bottom:5px;color:var(--slate)}
+.foot-line{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;padding-top:14px;border-top:1px solid var(--rule);font-size:12px;color:var(--muted);letter-spacing:.02em}
 
-/* pills */
-.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.pill{font-size:11.5px;font-weight:600;color:var(--brand);background:var(--brand-soft);border:1px solid #d9e4f6;border-radius:999px;padding:2px 9px}
-.pill.warm{color:var(--accent);background:var(--accent-soft);border-color:#f5ddcf}
+/* 인쇄 전용 러닝 헤더 */
+.print-run{display:none}
 
-/* school cards */
-.school-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.school-card{
-  background:var(--paper);border:1px solid var(--line);border-radius:14px;
-  padding:20px 22px;box-shadow:var(--shadow);
-}
-.school-card .sc-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:4px}
-.school-card .sc-head h4{font-size:17px;margin:0}
-.school-card .meta{font-size:12.5px;color:var(--ink-3);margin-bottom:12px}
-.school-card p{font-size:14.5px;color:var(--ink-2);margin:0 0 10px}
-.school-card .k{font-size:13px;color:var(--ink-3)}
-.badge{font-size:11px;font-weight:700;border-radius:6px;padding:3px 8px;white-space:nowrap}
-.badge.pick{background:var(--brand);color:#fff}
-.badge.num{background:#f2f4f7;color:var(--ink-2);font-variant-numeric:tabular-nums}
-
-/* two column prose */
-.split{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;align-items:start}
-
-/* footer */
-footer{
-  border-top:1px solid var(--line);
-  background:#fff;
-  padding:32px 0 44px;
-  color:var(--ink-3);font-size:13px;line-height:1.8;
-}
-footer h5{font-size:13px;color:var(--ink-2);margin:0 0 8px;letter-spacing:0}
-footer ul{margin:0 0 18px;padding-left:18px}
-footer li{margin-bottom:4px}
-.foot-line{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:18px;border-top:1px solid var(--line);margin-top:8px;font-size:12.5px}
-
-/* ── Responsive ─────────────────────── */
+/* ── 반응형 ────────────────────────────────── */
 @media (max-width:900px){
-  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .stat:nth-child(3){border-right:0}
-  .stat:nth-child(-n+3){border-bottom:1px solid var(--line)}
-  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .split{grid-template-columns:1fr}
+  .kpi.c4,.kpi.c6{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .kpi > div{border-bottom:1px solid var(--rule-2)}
 }
-@media (max-width:720px){
-  body{font-size:15.5px}
-  .wrap{width:min(100% - 28px, var(--max))}
-  .tldr,.pro-con,.school-grid,.g2,.g3,.g-hero{grid-template-columns:1fr}
-  .g4{grid-template-columns:1fr 1fr}
-  .hero{padding-top:36px}
-  .toc-inner{padding:8px 0}
-  .toc .num{display:none}
-  .bar{height:32px;font-size:11px}
-  .govisual{gap:3px}
+@media (max-width:760px){
+  body{font-size:15.5px;line-height:1.76}
+  .page{border-inline:0}
+  :root{--gutter:min(100% - 32px, 880px)}
+  .sec-head{grid-template-columns:1fr;gap:6px}
+  .sec-num{font-size:22px;padding-top:0}
+  .toc-list{columns:1}
+  .g2,.g3{grid-template-columns:1fr}
+  .kpi.c2,.kpi.c3,.kpi.c4,.kpi.c6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .glossary{grid-template-columns:1fr}
+  table.data{font-size:13px;min-width:520px}
+  h3{font-size:16px}
+  .scale-bar{height:30px}
+  .scale-bar span{font-size:10px}
 }
 
-/* ── Print ──────────────────────────── */
+/* ── 인쇄 (A4 포멀 리포트) ─────────────────── */
 @media print{
-  @page{margin:13mm 11mm}
-  body{background:#fff;font-size:9.6pt;line-height:1.55;color:#000}
-  .toc,.print-btn,.hero::after{display:none!important}
-  /* keep text readable when the printer drops background colours */
-  .hero p.lead strong{color:#000!important}
-  .rank,.badge.pick,.gbar,.bar span,.tag{background:none!important;color:#000!important}
-  .rank,.badge.pick{border:1px solid #666;font-weight:700}
-  .gbar,.bar span{border:1px solid #666}
-  .tag{border:1px solid currentColor}
-  .chip{color:#000!important;background:none!important;border:1px solid #aaa}
-  .callout,.callout.warn,.callout.good{background:none!important;border:1px solid #888}
-  .card,.school-card{padding:10pt 12pt}
-  .hero{background:none!important;color:#000;padding:0 0 12pt;border-bottom:2px solid #000}
-  .hero .eyebrow{color:#333;border-color:#999;background:none}
-  .hero p.lead{color:#222}
-  .chip{color:#222;background:#f2f2f2;border-color:#ccc}
-  .hero-note{color:#444;border-top-color:#ccc}
-  .card,.table-scroll,.school-card,.callout{box-shadow:none!important}
-  section{page-break-inside:auto;margin-bottom:14pt}
-  h1{font-size:19pt}h2{font-size:14.5pt}h3{font-size:11.5pt}h4{font-size:10pt}
-  h2,h3,h4{page-break-after:avoid}
-  .sec-head{margin-bottom:8pt}
-  .hero{padding-bottom:8pt}
-  .stats{-webkit-print-color-adjust:exact}
-  .pro-con{page-break-inside:auto;gap:8pt}
-  ul.clean li{font-size:9.2pt;margin-bottom:5pt;line-height:1.5}
-  .hero p.lead{font-size:9.5pt;line-height:1.6}
-  .card,.school-card,.table-scroll,.callout,.pro-con,.bar{page-break-inside:avoid}
-  .tldr .card{border-left-width:3px}
-  table{min-width:0;font-size:9pt}
-  thead th{position:static}
-  a{color:#000;text-decoration:underline}
-  .table-scroll{overflow:visible}
+  @page{size:A4;margin:20mm 18mm}
+  html,body{background:#fff}
+  .page{max-width:none;border:0}
+  :root{--gutter:100%}
+  body{font-size:9.6pt;line-height:1.55;color:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .nav,.print-btn,.term-tip{display:none!important}
+  a{color:#000;border-bottom:0;text-decoration:none}
+
+  /* 러닝 헤더·푸터 */
+  .print-run{
+    display:flex;position:fixed;left:0;right:0;height:8mm;
+    justify-content:space-between;align-items:center;
+    font-size:7.6pt;letter-spacing:.04em;color:#555;
+  }
+  .print-run.top{top:-14mm;border-bottom:.5pt solid #999}
+  .print-run.bot{bottom:-14mm;border-top:.5pt solid #999}
+
+  /* 표지 */
+  .cover{padding:0;break-after:page;page-break-after:always}
+  .doc-line{border-top:1.5pt solid #0f2342;border-bottom:.5pt solid #999;padding-bottom:2mm;margin-bottom:14mm;font-size:7.8pt}
+  .cover h1{font-size:22pt;line-height:1.3;margin-bottom:5mm}
+  .cover .sub{font-size:10.5pt;line-height:1.7;margin-bottom:12mm;color:#222}
+  table.meta{font-size:9pt}
+  table.meta th,table.meta td{border:.5pt solid #999;padding:2mm 3mm}
+  table.meta th{background:#f2f2f2!important;color:#000}
+
+  /* 차례 */
+  .toc-block{break-after:page;page-break-after:always;border-top:.5pt solid #999;padding-top:5mm}
+  .toc-list{columns:1}
+  .toc-list li{font-size:9.6pt;padding:1.6mm 0;border-bottom:.4pt dotted #bbb}
+
+  /* 섹션 */
+  section{margin-bottom:8mm}
+  .sec-head{border-top:1.2pt solid #0f2342;padding-top:3mm;margin-bottom:4mm;grid-template-columns:10mm 1fr;gap:0 4mm}
+  .sec-num{font-size:16pt;color:#0f2342}
+  .sec-kicker{font-size:7pt;color:#555}
+  h2{font-size:14pt;margin-bottom:2mm}
+  .sec-head p{font-size:9pt;color:#333}
+  h3{font-size:11pt;margin:6mm 0 2.5mm;padding-bottom:1.5mm;border-bottom:.5pt solid #999;break-after:avoid;page-break-after:avoid}
+  h4{font-size:10pt;break-after:avoid;page-break-after:avoid}
+  p,li{orphans:3;widows:3}
+
+  /* 표 */
+  .tbl-wrap{overflow:visible;border:0;margin:3mm 0}
+  table.data{min-width:0;width:100%;font-size:8.4pt;border-collapse:collapse;border:1pt solid #333}
+  table.data caption{font-size:8pt;padding:1.5mm 2mm;border:.5pt solid #999;background:#f2f2f2!important;color:#333;text-align:left}
+  table.data thead{display:table-header-group}
+  table.data thead th,table.data th.hd{background:#eee!important;color:#000;border:.5pt solid #777;font-size:7.8pt;white-space:normal}
+  table.data th,table.data td{border:.5pt solid #999;padding:1.6mm 2mm}
+  table.data tr,table.data tr.grp th{break-inside:avoid;page-break-inside:avoid}
+  table.data tr.grp th{background:#e8e8e8!important;color:#000}
+  table.data td.s{color:#444}
+  .tb-note{font-size:7.6pt;color:#444;margin-top:1.5mm}
+
+  /* 패널·상자 */
+  .panel{background:#fff!important;border:.5pt solid #999;padding:3mm 4mm;break-inside:avoid;page-break-inside:avoid}
+  .panel.tint{background:#f7f7f7!important}
+  .panel.accent-top{border-top:1pt solid #0f2342}
+  .note{background:#fff!important;border:.5pt solid #777;border-left:2pt solid #0f2342;padding:2.5mm 3.5mm;font-size:8.8pt;break-inside:avoid;page-break-inside:avoid}
+  .note.caution{border-left:2pt solid #8a3324}
+  .kpi{border:.5pt solid #999;break-inside:avoid;page-break-inside:avoid}
+  .kpi > div{border-right:.5pt solid #999;border-bottom:.5pt solid #999;padding:2.5mm 3mm}
+  .kpi b{font-size:11pt;color:#0f2342}
+  .kpi span{font-size:7.4pt;color:#444}
+  ul.clean li,ul.num li{font-size:8.8pt;margin-bottom:1.5mm;color:#1a1a1a}
+
+  /* 등급 스케일 — 인쇄에서도 구분되도록 테두리 */
+  .scale{break-inside:avoid;page-break-inside:avoid}
+  .scale-bar{border:.5pt solid #777;height:8mm}
+  .scale-bar span{border-right:.5pt solid #fff;font-size:7pt;color:#fff}
+  .scale-bar span.s4,.scale-bar span.s5,.scale-bar span.s6,.scale-bar span.s7,.scale-bar span.s8,.scale-bar span.s9{color:#000}
+
+  /* 용어: 인쇄에서는 일반 텍스트처럼 */
+  .term{border-bottom:0!important;cursor:auto;background:none!important}
+  .term:focus{outline:none}
+
+  /* 용어집 */
+  .glossary{grid-template-columns:1fr;gap:0}
+  .glossary .gl{padding:2mm 0;border-bottom:.4pt solid #ccc}
+  .glossary dt{font-size:9pt}
+  .glossary dd{font-size:8.4pt;color:#333}
+  .gl-hint{display:none}
+
+  footer{border-top:1pt solid #0f2342;padding:4mm 0 0;font-size:8pt;break-inside:avoid}
+  footer h5{font-size:7.4pt}
+  footer li{font-size:8pt}
 }
 </style>
 </head>
 <body>
+<div class="page">
 
-<header class="hero">
-  <div class="wrap">
-    <span class="eyebrow">고입·대입 분석 보고서 · 2026.11.29</span>
-    <h1>동작·관악에서 시작하는 고입,<br>그리고 2028 대입 개편</h1>
-    <p class="lead">
-      서울 동작·관악구에 사는 초6 여학생을 기준으로, <strong style="color:#fff">미림여자고등학교</strong>를 집중 분석하고
-      같은 학군의 추천 고교를 비교한 뒤, <strong style="color:#fff">반포·서초(8학군)</strong>와의 유불리,
-      그리고 <strong style="color:#fff">2028 대입 개편 이후 서울 상위 11개 대학의 수시·정시 구조</strong>까지 한 번에 정리했습니다.
-    </p>
-    <div class="chips">
-      <span class="chip">👧 초6 여학생 · 2029년 고교 입학</span>
-      <span class="chip">📘 내신 5등급제</span>
-      <span class="chip">🖊️ 2028 통합형 수능</span>
-      <span class="chip">🏫 동작·관악 9학군</span>
-      <span class="chip">🎯 수시 중심 전략</span>
-    </div>
-    <div class="hero-note">
-      <span>2026년 학교알리미 공시 · 2028학년도 대입 시행계획 기준</span>
-      <span>최종 확인은 각 학교 교육과정 편성표와 대학 모집요강</span>
-    </div>
+<header class="cover wrap">
+  <div class="doc-line">
+    <span>입시 분석 보고서 · <b>제2판</b></span>
+    <span>문서번호 <b>ADM-2026-1130-02</b></span>
+    <span>기준 시점 <b>2026. 11. 30.</b></span>
   </div>
+  <div class="vol">고입·대입 분석 시리즈 · Vol. 2</div>
+  <h1>동작·관악 고입과 2028 대입 개편 분석 보고서</h1>
+  <p class="sub">
+    서울 동작·관악구에 거주하는 초6 여학생(2029년 고교 입학 · 2032학년도 대입)을 기준으로
+    미림여자고등학교를 집중 분석하고, 같은 9학군의 추천 고교를 비교한 뒤,
+    반포·서초(8학군)와의 유불리와 2028 대입 개편 이후 서울 상위 11개 대학의 수시·정시 구조,
+    5등급제의 실제 작동 방식까지 정리한 보고서입니다.
+  </p>
+  <table class="meta">
+    <tr><th>문서번호</th><td>ADM-2026-1130-02 (초판 ADM-2026-1129-01의 증보판)</td><th>기준 시점</th><td>2026년 11월 30일</td></tr>
+    <tr><th>대상</th><td>2029년 고교 입학 예정 여학생 및 학부모 (동작·관악구 거주)</td><th>적용 대입</th><td>2028 대입 개편 적용 세대(2032학년도)</td></tr>
+    <tr><th>근거 자료</th><td>2026년 학교알리미 공시, 2028학년도 대입 시행계획, 대교협 확정 일정, 2026 국정감사 제출 자료</td><th>발행</th><td>이승원</td></tr>
+  </table>
+  <nav class="toc-block" aria-label="차례">
+    <p class="toc-title">차례</p>
+    <ol class="toc-list">
+      <li><a href="#summary"><span class="tnum">00</span>핵심 요약<span class="tsec">Executive Summary</span></a></li>
+      <li><a href="#mirim"><span class="tnum">01</span>미림여자고등학교 집중 분석</a></li>
+      <li><a href="#schools"><span class="tnum">02</span>동작·관악(9학군) 추천 고교 비교</a></li>
+      <li><a href="#district"><span class="tnum">03</span>9학군 vs 8학군 유불리</a></li>
+      <li><a href="#admission"><span class="tnum">04</span>상위 11개 대학 수시·정시 구조</a></li>
+      <li><a href="#calendar"><span class="tnum">05</span>연간 세부 일정과 ‘반포 정시 강세’</a></li>
+      <li><a href="#region"><span class="tnum">06</span>지역 쏠림과 블라인드의 역설</a></li>
+      <li><a href="#grade5"><span class="tnum">07</span>5등급제 전후 비교와 성취도 판별</a></li>
+      <li><a href="#glossary"><span class="tnum">부록 A</span>입시 용어 해설</a></li>
+    </ol>
+  </nav>
 </header>
 
-<nav class="toc" aria-label="목차">
-  <div class="wrap toc-inner">
-    <a href="#summary"><span class="num">00</span>핵심 요약</a>
+<nav class="nav" aria-label="섹션 이동">
+  <div class="wrap">
+    <a href="#summary"><span class="num">00</span>요약</a>
     <a href="#mirim"><span class="num">01</span>미림여고</a>
-    <a href="#schools"><span class="num">02</span>9학군 추천 고교</a>
+    <a href="#schools"><span class="num">02</span>9학군 고교</a>
     <a href="#district"><span class="num">03</span>9학군 vs 8학군</a>
     <a href="#admission"><span class="num">04</span>수시·정시 구조</a>
-    <button class="print-btn" type="button" onclick="window.print()">🖨 인쇄 · PDF</button>
+    <a href="#calendar"><span class="num">05</span>연간 일정</a>
+    <a href="#region"><span class="num">06</span>지역 쏠림</a>
+    <a href="#grade5"><span class="num">07</span>5등급제</a>
+    <a href="#glossary">부록 A</a>
+    <button class="print-btn" type="button" onclick="window.print()">인쇄</button>
   </div>
 </nav>
 
 <main class="wrap">
 
-  <!-- 00 요약 -->
+  <!-- ══════════ 00 요약 ══════════ -->
   <section id="summary">
     <div class="sec-head">
-      <span class="sec-kicker">Summary</span>
-      <h2>먼저 결론만 정리하면</h2>
-      <p>네 갈래 질문(미림여고 평판 · 9학군 추천 고교 · 반포와의 유불리 · 수시·정시 구조)에 대한 답을 한 장으로 압축했습니다.</p>
+      <div class="sec-num">00</div>
+      <div>
+        <div class="sec-kicker">Executive Summary</div>
+        <h2>핵심 요약</h2>
+        <p>네 갈래 질문(미림여고 평판 · 9학군 추천 고교 · 반포와의 유불리 · 수시·정시 구조)에 대한 결론과, 이번 판에서 추가한 세 가지 쟁점의 요지를 먼저 정리합니다.</p>
+      </div>
     </div>
 
-    <div class="tldr">
-      <div class="card">
-        <h4><span class="ico">🏫</span> 미림여고</h4>
-        <p><strong>수시(학종) 관리가 꼼꼼한 소수정예 여고.</strong> 43년 연속 서울대 배출·4년제 진학률 57.5%가 강점이지만, 1학년 155명이라 5등급제 1등급 자리가 약 16명뿐입니다.</p>
+    <div class="grid g2">
+      <div class="panel accent-top">
+        <h4>01 · 미림여고</h4>
+        <p><span class="term" data-term="학종">수시(학종)</span> 관리가 촘촘한 소수정예 여고입니다. 43년 연속 서울대 합격생 배출과 4년제 진학률 57.5%가 강점이나, 1학년 155명이라 <span class="term" data-term="5등급제">5등급제</span> 1등급 자리는 약 16명뿐입니다.</p>
       </div>
-      <div class="card">
-        <h4><span class="ico">📊</span> 9학군 추천</h4>
-        <p><strong>이과·균형형은 숭의여고, 밀착 학종은 미림·문영여고, 내신 등급을 안정적으로 따려면 당곡·광신고.</strong> 1등급 자리 수(학년 인원)를 함께 보는 것이 핵심입니다.</p>
+      <div class="panel accent-top">
+        <h4>02 · 9학군 추천</h4>
+        <p>이과·균형형은 숭의여고, 밀착 학종은 미림·문영여고, 등급을 안정적으로 확보하려면 당곡·광신고입니다. 판단의 축은 ‘1등급 자리 수’, 즉 학년 인원입니다.</p>
       </div>
-      <div class="card">
-        <h4><span class="ico">⚖️</span> 9학군 vs 8학군</h4>
-        <p><strong>수시 현역 승률은 동작·관악, 수능까지 보는 최상위 환경은 반포.</strong> 5등급제에서는 1등급(10%)을 놓치면 바로 2등급으로 묶여 이 차이가 더 커졌습니다.</p>
+      <div class="panel accent-top">
+        <h4>03 · 9학군 vs 8학군</h4>
+        <p>수시 현역 승률은 동작·관악, 수능까지 보는 최상위 환경은 반포입니다. 5등급제에서는 1등급(10%)을 놓치면 곧바로 2등급으로 묶여 이 차이가 더 커졌습니다.</p>
       </div>
-      <div class="card">
-        <h4><span class="ico">🎓</span> 상위 11개大</h4>
-        <p><strong>수시 약 62% : 정시 약 38%.</strong> 학종 36%가 가장 큰 문이고, 교과는 ‘내신 100%’가 폐지, 정시도 10개 대학이 학생부를 10~40% 반영합니다.</p>
+      <div class="panel accent-top">
+        <h4>04 · 상위 11개 대학</h4>
+        <p>수시 약 62% : 정시 약 38%입니다. 학종 36%가 가장 큰 문이고, 교과전형의 ‘내신 100%’는 폐지되었으며, 정시도 한국외대를 뺀 10개 대학이 학생부를 10~40% 반영합니다.</p>
       </div>
+    </div>
+
+    <div class="panel tint" style="margin-top:14px">
+      <h4>이번 판에서 추가한 세 가지</h4>
+      <ul class="clean">
+        <li><strong>일정과 ‘반포 정시 강세’의 정확한 의미(05).</strong> <span class="term" data-term="수시">수시</span>와 <span class="term" data-term="정시">정시</span>는 동시 지원이 불가능한 1·2차전 구조입니다. 반포권의 강세는 ‘동시 지원’이 아니라 <strong>수시를 상향으로만 써서 <span class="term" data-term="수시 납치">수시 납치</span>를 피하고 정시로 승부하는 설계</strong>를 뜻합니다.</li>
+        <li><strong>지역 쏠림과 <span class="term" data-term="블라인드">고교 블라인드 평가</span>의 역설(06).</strong> 서울대 정시의 수도권 비중은 약 80%, 일반전형만 보면 83.8%입니다. 블라인드 도입 이후에도 서울대 수시 최초합격자 중 일반고 비율은 4년 연속 50% 미만, <span class="term" data-term="영재학교">영재학교</span> 비율은 19.5%로 역대 최고입니다.</li>
+        <li><strong>5등급제의 실제 작동(07).</strong> 1등급 문턱은 4%에서 10%로 넓어졌지만 2등급에 기존 2~4등급이 몰립니다. <span class="term" data-term="성취도">성취도</span> A는 석차가 아니라 절대 점수이므로, 학교별 시험 난이도는 평균·분포표·과목 수준으로 걸러야 합니다.</li>
+      </ul>
     </div>
   </section>
 
-  <!-- 01 미림여고 -->
+  <!-- ══════════ 01 미림여고 ══════════ -->
   <section id="mirim">
     <div class="sec-head">
-      <span class="sec-kicker">Section 01</span>
-      <h2>미림여자고등학교 집중 분석</h2>
-      <p>관악구 신림동 · 사립 여고 · 일반고. 2016년 자사고에서 일반고로 전환한 뒤 ‘공교육 롤모델’로 불리는 학교입니다.</p>
-    </div>
-
-    <div class="card stats" style="margin-bottom:18px">
-      <div class="stat"><b>442명</b><span>전교생 (2026 공시)</span></div>
-      <div class="stat"><b>155명</b><span>1학년</span></div>
-      <div class="stat"><b>24.6명</b><span>학급당 평균</span></div>
-      <div class="stat"><b>57.5%</b><span>4년제 진학률<span class="rank">관악 2위</span></span></div>
-      <div class="stat"><b>43년</b><span>연속 서울대 합격생</span></div>
-      <div class="stat"><b>1.7%</b><span>학업중단율</span></div>
-    </div>
-
-    <div class="card" style="margin-bottom:18px">
-      <h4>개요</h4>
-      <p style="margin-bottom:10px">
-        <strong>사립 여자고등학교(일반고)</strong>로, 1982학년도부터 이어온 서울대 합격생 배출 전통이 학교의 대표 지표입니다.
-        2016년 자사고에서 일반고로 전환된 이후 오히려 대입 실적이 올라 ‘공교육 롤모델’로 소개되어 왔고,
-        전환 이후에도 진학 지도 조직과 프로그램을 그대로 유지해 온 것이 특징입니다.
-      </p>
-      <div class="pills">
-        <span class="pill">사립 · 단설</span>
-        <span class="pill">일반고 (2016 전환)</span>
-        <span class="pill">관악구 신림동 · 호암로</span>
-        <span class="pill">신림선 서울대벤처타운역 도보 8분</span>
-        <span class="pill warm">소규모 학년 (155명)</span>
+      <div class="sec-num">01</div>
+      <div>
+        <div class="sec-kicker">Section 01 · School Profile</div>
+        <h2>미림여자고등학교 집중 분석</h2>
+        <p>관악구 신림동 · 사립 여고 · 일반고. 2016년 <span class="term" data-term="자사고">자사고</span>에서 일반고로 전환한 뒤 ‘공교육 롤모델’로 불리는 학교입니다.</p>
       </div>
     </div>
 
-    <div class="pro-con">
-      <div class="card pros">
-        <div class="card-title"><h4 style="margin:0">강점</h4><span class="tag pros">STRENGTH</span></div>
-        <ul class="clean check">
-          <li><strong>43년 연속 서울대 합격생.</strong> 1982학년도부터 이어졌고 2026학년도 수시에서는 서울대 의과대학 합격생까지 배출했습니다. 4년제 대학 진학률 <strong>57.5%</strong>로 관악구 2위입니다.</li>
-          <li><strong>촘촘한 진학 지도.</strong> 방학 중 1:1 컨설팅, 2학년부터 시작하는 모의면접, 입학사정관 초청 설명회까지 학년별로 진학 프로그램이 이어집니다.</li>
-          <li><strong>세특·탐구를 채우는 교육과정.</strong> 과학 보통교과 전 과목을 개설하고 핵심 교과를 4학점으로 편성합니다. 동아리 30여 개, AI·자율주행 캠프, 라파엘 의료 봉사단 등 학생부에 남길 활동이 다양합니다.</li>
-          <li><strong>차분한 면학 환경.</strong> 학업중단율 1.7%·전출률 1.5%로 서울 평균보다 낮고, 자기주도학습실(연학재·미인재)과 도서관 등 학습 공간 관리가 잘 되어 있다는 평가가 많습니다.</li>
+    <div class="kpi c6">
+      <div><b>442명</b><span>전교생 (2026 공시)</span></div>
+      <div><b>155명</b><span>1학년</span></div>
+      <div><b>24.6명</b><span>학급당 평균</span></div>
+      <div><b>57.5%</b><span>4년제 진학률 · 관악 2위</span></div>
+      <div><b>43년</b><span>연속 서울대 합격생</span></div>
+      <div><b>1.7%</b><span>학업중단율</span></div>
+    </div>
+
+    <div class="panel">
+      <h4>개요</h4>
+      <p>사립 여자고등학교(일반고)로, 1982학년도부터 이어온 서울대 합격생 배출 전통이 학교의 대표 지표입니다. 2016년 자사고에서 일반고로 전환된 이후 오히려 대입 실적이 올라 ‘공교육 롤모델’로 소개되어 왔고, 전환 이후에도 진학 지도 조직과 프로그램을 그대로 유지해 온 것이 특징입니다.</p>
+      <p class="tb-note" style="font-size:13.5px;color:var(--slate)">
+        사립 · 단설 &nbsp;|&nbsp; 일반고(2016 전환) &nbsp;|&nbsp; 관악구 신림동 호암로 &nbsp;|&nbsp; 신림선 서울대벤처타운역 도보 8분 &nbsp;|&nbsp; 소규모 학년(155명)
+      </p>
+    </div>
+
+    <div class="grid g2" style="margin-top:14px">
+      <div class="panel">
+        <h4>강점</h4>
+        <ul class="clean">
+          <li><strong>43년 연속 서울대 합격생.</strong> 1982학년도부터 이어졌고 2026학년도 수시에서는 서울대 의과대학 합격생까지 배출했습니다. 4년제 대학 진학률 57.5%로 관악구 2위입니다.</li>
+          <li><strong>촘촘한 진학 지도.</strong> 방학 중 1:1 컨설팅, 2학년부터 시작하는 모의면접, 입학사정관 초청 설명회까지 학년별 프로그램이 이어집니다.</li>
+          <li><strong>탐구를 채우는 교육과정.</strong> 과학 보통교과 전 과목을 개설하고 핵심 교과를 4학점으로 편성합니다. 동아리 30여 개, AI·자율주행 캠프, 의료 봉사단 등 <span class="term" data-term="세특">세특</span>에 남길 활동이 다양합니다.</li>
+          <li><strong>차분한 면학 환경.</strong> 학업중단율 1.7%·전출률 1.5%로 서울 평균보다 낮고, 자기주도학습실과 도서관 등 학습 공간 관리가 잘 되어 있다는 평가가 많습니다.</li>
         </ul>
       </div>
-
-      <div class="card cons">
-        <div class="card-title"><h4 style="margin:0">유의점</h4><span class="tag cons">WATCH OUT</span></div>
-        <ul class="clean warn">
+      <div class="panel">
+        <h4>유의점</h4>
+        <ul class="clean">
           <li><strong>1등급 자리가 약 16명뿐.</strong> 1학년 155명 기준 5등급제 1등급(상위 10%)은 약 16명. 한 번 밀리면 만회가 어려운 구조입니다.</li>
-          <li><strong>시험 난도와 수행 비중.</strong> 수학·영어 난도가 높고(공통수학1 성취도 A 13.6%), 서·논술형 44%·수행평가 20~40% 비중이 커서 꼼꼼한 관리가 필수입니다.</li>
-          <li><strong>3학년 2학기에 국·수·영 필수 수업 미편성.</strong> 마지막 학기의 정시·면접 준비는 자기주도 학습력으로 끌고 가야 합니다.</li>
+          <li><strong>시험 난도와 수행 비중.</strong> 수학·영어 난도가 높고(공통수학1 <span class="term" data-term="성취도">성취도</span> A 13.6%), 서·논술형 44%·수행평가 20~40% 비중이 커서 꼼꼼한 관리가 필수입니다.</li>
+          <li><strong>3학년 2학기 국·수·영 필수 수업 미편성.</strong> 마지막 학기의 정시·면접 준비는 자기주도 학습력으로 끌고 가야 합니다.</li>
           <li><strong>통학 환경.</strong> 호암로 경사 위치에 있고 신림선 서울대벤처타운역에서 도보 8분. 2025년 9월 학교 앞 횡단보도가 신설되어 보행 안전은 개선되었습니다.</li>
         </ul>
       </div>
     </div>
 
-    <div class="callout good" style="margin-top:18px">
-      <b>한 줄 판단 —</b> 수행평가와 생기부를 성실히 챙겨 <b>수시(학생부종합)</b>로 승부하려는 학생에게는 매우 잘 맞는 학교입니다.
-      반대로 “편하게 내신 등급을 따는 것”이 목표라면 인원수와 경쟁 밀도 면에서 빡빡합니다.
+    <div class="note">
+      <b>판단 —</b> 수행평가와 생기부를 성실히 챙겨 <b>수시(학생부종합)</b>로 승부하려는 학생에게는 매우 잘 맞는 학교입니다. 반대로 “편하게 내신 등급을 따는 것”이 목표라면 인원수와 경쟁 밀도 면에서 빡빡합니다.
     </div>
   </section>
 
-  <!-- 02 9학군 추천 -->
+  <!-- ══════════ 02 9학군 ══════════ -->
   <section id="schools">
     <div class="sec-head">
-      <span class="sec-kicker">Section 02</span>
-      <h2>동작·관악(9학군) 수시 추천 고교</h2>
-      <p>여학생 기준, 2026년 공시·교육과정 기준 핵심 5개교와 신설 1개교. 두 구의 일반고를 함께 지원할 수 있는 9학군이 전제입니다.</p>
+      <div class="sec-num">02</div>
+      <div>
+        <div class="sec-kicker">Section 02 · School Comparison</div>
+        <h2>동작·관악(9학군) 수시 추천 고교</h2>
+        <p>여학생 기준, 2026년 공시·교육과정 기준 핵심 5개교와 신설 1개교. 두 구의 일반고를 함께 지원할 수 있는 <span class="term" data-term="학군">9학군</span>이 전제입니다.</p>
+      </div>
     </div>
 
-    <div class="callout">
-      <b>먼저 볼 숫자 —</b> 5등급제에서는 1등급이 <b>학년 인원의 10%</b>입니다. 그래서 같은 실력이라도 학년 인원이 많을수록 1등급 자리가 넓습니다.
-      아래 표의 ‘1등급 자리’는 2026년 1학년 인원 × 10%로 계산한 값입니다.
+    <div class="note">
+      <b>먼저 볼 숫자 —</b> 5등급제에서는 1등급이 <b>학년 인원의 10%</b>입니다. 같은 실력이라도 학년 인원이 많을수록 1등급 자리가 넓습니다. 아래 표의 ‘1등급 자리’는 2026년 1학년 인원 × 10%로 계산한 값입니다.
     </div>
 
-    <div class="table-scroll" style="margin-top:16px">
-      <table>
+    <div class="tbl-wrap">
+      <table class="data">
         <caption>표 1. 동작·관악 9학군 여학생 추천 고교 비교 (2026년 공시·교육과정 기준)</caption>
         <thead>
           <tr>
@@ -544,276 +522,251 @@ footer li{margin-bottom:4px}
         </thead>
         <tbody>
           <tr>
-            <td class="school">숭의여고<small>과학중점</small></td>
-            <td class="loc">사립 여고<span>동작구 대방동</span></td>
-            <td class="num-cell">약 223명<br><span style="color:var(--brand-2)">약 22명</span></td>
-            <td class="rate">47.6%<span class="rank gold">동작 1위</span></td>
+            <td class="k">숭의여고<br><small>과학중점</small></td>
+            <td class="s">사립 여고<br>동작구 대방동</td>
+            <td class="n">약 223명<br><span style="color:var(--navy-2)">약 22명</span></td>
+            <td class="nowrap"><strong>47.6%</strong><br><small class="s">동작 1위</small></td>
             <td>여고 중 최대 규모, 과목 선택권이 학군 내 최다 수준. 이과·균형형 수시 1순위.</td>
             <td>미션스쿨(아침 예배·7:45 등교), 고3 2학기까지 국·수·영 필수</td>
           </tr>
           <tr>
-            <td class="school">미림여고<small>일반고</small></td>
-            <td class="loc">사립 여고<span>관악구 신림동</span></td>
-            <td class="num-cell">약 155명<br><span style="color:var(--brand-2)">약 16명</span></td>
-            <td class="rate">57.5%<span class="rank">관악 2위</span></td>
+            <td class="k">미림여고<br><small>일반고</small></td>
+            <td class="s">사립 여고<br>관악구 신림동</td>
+            <td class="n">약 155명<br><span style="color:var(--navy-2)">약 16명</span></td>
+            <td class="nowrap"><strong>57.5%</strong><br><small class="s">관악 2위</small></td>
             <td>43년 연속 서울대 배출. 소수정예 밀착 학종 관리, 진학 프로그램이 촘촘.</td>
             <td>내신 경쟁이 치열, 1등급 자리가 좁음</td>
           </tr>
           <tr>
-            <td class="school">서울문영여고<small>일반고</small></td>
-            <td class="loc">사립 여고<span>관악구 봉천동</span></td>
-            <td class="num-cell">약 182명<br><span style="color:var(--brand-2)">약 18명</span></td>
-            <td class="rate">49.5%</td>
-            <td>자사고·특목고 지망생 유입으로 면학 분위기 최상. 영재학급·MY연구소 등 학종 프로그램 풍부.</td>
+            <td class="k">서울문영여고<br><small>일반고</small></td>
+            <td class="s">사립 여고<br>관악구 봉천동</td>
+            <td class="n">약 182명<br><span style="color:var(--navy-2)">약 18명</span></td>
+            <td class="nowrap"><strong>49.5%</strong></td>
+            <td>자사고·특목고 지망생 유입으로 면학 분위기 최상. 영재학급·연구 프로그램 등 학종 기반 풍부.</td>
             <td>학군 내 내신 경쟁이 가장 치열한 편</td>
           </tr>
           <tr>
-            <td class="school">당곡고<small>자공고 · AI 중점</small></td>
-            <td class="loc">공립 공학<span>관악구 봉천동</span></td>
-            <td class="num-cell">약 240명대<br><span style="color:var(--brand-2)">약 24명</span></td>
-            <td class="rate">—<span style="font-weight:500;color:var(--ink-3);font-size:12px"> (학군 최대 규모)</span></td>
+            <td class="k">당곡고<br><small>자공고 · AI 중점</small></td>
+            <td class="s">공립 공학<br>관악구 봉천동</td>
+            <td class="n">약 240명대<br><span style="color:var(--navy-2)">약 24명</span></td>
+            <td class="nowrap"><span class="s">—</span><br><small class="s">학군 최대 규모</small></td>
             <td>전교생 700명대. 5등급제 1·2등급 인원 폭이 가장 넓어 공학에서 내신·세특을 안정적으로 챙기기 전략적.</td>
             <td>규모가 큰 만큼 개별 밀착도는 학교 자체 관리에 의존</td>
           </tr>
           <tr>
-            <td class="school">광신고<small>공학</small></td>
-            <td class="loc">사립 공학<span>관악구 신림동</span></td>
-            <td class="num-cell">약 160명대<br><span style="color:var(--brand-2)">약 16명</span></td>
-            <td class="rate">58.0%<span class="rank">관악 1위</span></td>
+            <td class="k">광신고<br><small>공학</small></td>
+            <td class="s">사립 공학<br>관악구 신림동</td>
+            <td class="n">약 160명대<br><span style="color:var(--navy-2)">약 16명</span></td>
+            <td class="nowrap"><strong>58.0%</strong><br><small class="s">관악 1위</small></td>
             <td>공학 전환 후 관악구 4년제 진학률 1위. 수행평가 비중 40~50%로 성실한 학생이 내신 챙기기 유리.</td>
             <td>전교생 463~486명 규모, 여학생 비중·분위기 확인 필요</td>
           </tr>
           <tr>
-            <td class="school">흑석고<small>2026.3 개교 · 참고</small></td>
-            <td class="loc">공립 공학<span>동작구 흑석동</span></td>
-            <td class="num-cell">신입생 210명<br><span style="color:var(--ink-3)">8학급</span></td>
-            <td class="rate">—<span style="font-weight:500;color:var(--ink-3);font-size:12px"> (신설)</span></td>
+            <td class="k">흑석고<br><small>2026.3 개교 · 참고</small></td>
+            <td class="s">공립 공학<br>동작구 흑석동</td>
+            <td class="n">신입생 210명<br><span class="s">8학급</span></td>
+            <td class="nowrap"><span class="s">—</span><br><small class="s">신설</small></td>
             <td>신축·적정 규모, 상도동 인접. 향후 입결 추이를 지켜볼 만한 학교.</td>
             <td>대입 실적이 아직 없음</td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="tb-note">※ 1등급 자리는 2026년 1학년 인원의 10% 기준 추정치입니다. 당곡고는 전교생 700명대, 광신고는 463~486명 규모로 공시되어 있어 학년 인원은 매년 달라질 수 있습니다.</p>
+    <p class="tb-note">1등급 자리는 2026년 1학년 인원의 10% 기준 추정치입니다. 당곡고는 전교생 700명대, 광신고는 463~486명 규모로 공시되어 있어 학년 인원은 매년 달라질 수 있습니다.</p>
 
-    <h3>학교별 상세</h3>
-    <div class="school-grid">
-      <div class="school-card">
-        <div class="sc-head"><h4>숭의여고</h4><span class="badge pick">이과·균형형 1순위</span></div>
-        <div class="meta">동작구 대방동 · 사립 여고 · 과학중점학교</div>
-        <p><strong>1학년 약 223명(1등급 약 22명)</strong>으로 여고 중 규모가 가장 큽니다. 동작구 4년제 진학률 1위(47.6%)에 과목 선택권이 학군 내 최다 수준이라 이과·균형형 수시에 가장 안정적입니다.</p>
-        <p class="k"><strong>유의점</strong> 미션스쿨로 아침 예배와 7:45 등교가 있고, 고3 2학기까지 국·수·영이 필수입니다.</p>
+    <h3><span class="n">2.1</span>학교별 요약</h3>
+    <div class="grid g2">
+      <div class="panel">
+        <h4>숭의여고 — 이과·균형형 1순위</h4>
+        <p class="tb-note" style="font-size:13px;margin-bottom:8px">동작구 대방동 · 사립 여고 · <span class="term" data-term="과학중점">과학중점학교</span></p>
+        <p style="font-size:14.5px">1학년 약 223명(1등급 약 22명)으로 여고 중 규모가 가장 큽니다. 동작구 4년제 진학률 1위(47.6%)에 과목 선택권이 학군 내 최다 수준이라 이과·균형형 수시에 가장 안정적입니다. 유의점은 미션스쿨로 아침 예배와 7:45 등교가 있고, 고3 2학기까지 국·수·영이 필수라는 점입니다.</p>
       </div>
-
-      <div class="school-card">
-        <div class="sc-head"><h4>미림여고</h4><span class="badge num">소수정예 학종</span></div>
-        <div class="meta">관악구 신림동 · 사립 여고 · 일반고</div>
-        <p><strong>1학년 약 155명(1등급 약 16명)</strong>. 관악구 4년제 진학률 2위(57.5%)에 43년 연속 서울대 배출. 소수정예 밀착 학종 관리가 강점이지만 내신 경쟁이 치열합니다.</p>
-        <p class="k"><strong>유의점</strong> 인원이 적어 1등급 방어가 어렵고, 시험 난도·수행 비중이 높습니다.</p>
+      <div class="panel">
+        <h4>미림여고 — 소수정예 학종</h4>
+        <p class="tb-note" style="font-size:13px;margin-bottom:8px">관악구 신림동 · 사립 여고 · 일반고</p>
+        <p style="font-size:14.5px">1학년 약 155명(1등급 약 16명). 관악구 4년제 진학률 2위(57.5%)에 43년 연속 서울대 배출. 소수정예 밀착 학종 관리가 강점이지만 내신 경쟁이 치열하고, 인원이 적어 1등급 방어가 어렵습니다.</p>
       </div>
-
-      <div class="school-card">
-        <div class="sc-head"><h4>서울문영여고</h4><span class="badge num">면학 분위기 최상</span></div>
-        <div class="meta">관악구 봉천동 · 사립 여고 · 일반고</div>
-        <p><strong>1학년 약 182명(1등급 약 18명)</strong>, 4년제 진학률 49.5%. 자사고·특목고 지망생 유입으로 면학 분위기가 최상이고 영재학급·MY연구소 등 학종 프로그램이 풍부합니다.</p>
-        <p class="k"><strong>유의점</strong> 학군 내에서 내신 경쟁이 가장 치열한 편입니다.</p>
+      <div class="panel">
+        <h4>서울문영여고 — 면학 분위기 최상</h4>
+        <p class="tb-note" style="font-size:13px;margin-bottom:8px">관악구 봉천동 · 사립 여고 · 일반고</p>
+        <p style="font-size:14.5px">1학년 약 182명(1등급 약 18명), 4년제 진학률 49.5%. 자사고·<span class="term" data-term="특목고">특목고</span> 지망생 유입으로 면학 분위기가 최상이고 영재학급·연구 프로그램이 풍부합니다. 다만 학군 내에서 내신 경쟁이 가장 치열한 편입니다.</p>
       </div>
-
-      <div class="school-card">
-        <div class="sc-head"><h4>당곡고</h4><span class="badge num">규모 최대 · AI 중점</span></div>
-        <div class="meta">관악구 봉천동 · 공립 공학 · 자공고</div>
-        <p><strong>1학년 약 240명대(1등급 약 24명)</strong>, 전교생 700명대로 학군 내 최대 규모. AI 중점학교로 5등급제 1·2등급 인원 폭이 가장 넓어 공학에서 내신 등급·세특을 안정적으로 챙기려는 여학생에게 전략적입니다.</p>
-        <p class="k"><strong>유의점</strong> 규모가 큰 만큼 개별 밀착 관리는 학교 운영에 따라 달라집니다.</p>
+      <div class="panel">
+        <h4>당곡고 — 규모 최대 · AI 중점</h4>
+        <p class="tb-note" style="font-size:13px;margin-bottom:8px">관악구 봉천동 · 공립 공학 · <span class="term" data-term="자공고">자공고</span></p>
+        <p style="font-size:14.5px">1학년 약 240명대(1등급 약 24명), 전교생 700명대로 학군 내 최대 규모. AI 중점학교로 5등급제 1·2등급 인원 폭이 가장 넓어 공학에서 내신 등급·세특을 안정적으로 챙기려는 여학생에게 전략적입니다. 규모가 큰 만큼 개별 밀착 관리는 학교 운영에 따릅니다.</p>
       </div>
-
-      <div class="school-card">
-        <div class="sc-head"><h4>광신고</h4><span class="badge num">진학률 1위</span></div>
-        <div class="meta">관악구 신림동 · 사립 공학</div>
-        <p><strong>1학년 약 160명대(1등급 약 16명)</strong>, 전교생 463~486명. 공학 전환 후 관악구 4년제 진학률 1위(58.0%)로 올라섰고, 수행평가 비중이 40~50%로 높아 성실한 여학생이 내신을 챙기기 유리합니다.</p>
-        <p class="k"><strong>유의점</strong> 인원이 적은 편이라 1등급 자리는 넓지 않습니다.</p>
+      <div class="panel">
+        <h4>광신고 — 진학률 1위</h4>
+        <p class="tb-note" style="font-size:13px;margin-bottom:8px">관악구 신림동 · 사립 공학</p>
+        <p style="font-size:14.5px">1학년 약 160명대(1등급 약 16명), 전교생 463~486명. 공학 전환 후 관악구 4년제 진학률 1위(58.0%)로 올라섰고, 수행평가 비중이 40~50%로 높아 성실한 여학생이 내신을 챙기기 유리합니다. 인원이 적은 편이라 1등급 자리는 넓지 않습니다.</p>
       </div>
-
-      <div class="school-card" style="border-style:dashed">
-        <div class="sc-head"><h4>참고 · 흑석고</h4><span class="badge num">2026.3 개교</span></div>
-        <div class="meta">동작구 흑석동 · 공립 공학</div>
-        <p>2026년 3월 개교, 신입생 210명(8학급). 대입 실적은 아직 없지만 상도동에 인접하고 신축·적정 규모라 향후 추이를 주목할 만합니다.</p>
-        <p class="k"><strong>유의점</strong> 개교 첫해라 학교 문화·진학 지도가 아직 형성 중입니다.</p>
+      <div class="panel">
+        <h4>참고 · 흑석고</h4>
+        <p class="tb-note" style="font-size:13px;margin-bottom:8px">동작구 흑석동 · 공립 공학 · 2026.3 개교</p>
+        <p style="font-size:14.5px">2026년 3월 개교, 신입생 210명(8학급). 대입 실적은 아직 없지만 상도동에 인접하고 신축·적정 규모라 향후 추이를 주목할 만합니다. 개교 첫해라 학교 문화·진학 지도가 형성 중입니다.</p>
       </div>
     </div>
 
-    <h3>성향별 추천</h3>
-    <div class="grid g3">
-      <div class="card">
-        <h4>🔬 이과 · 균형형</h4>
-        <p style="font-size:14.5px;color:var(--ink-2);margin:0"><strong>숭의여고</strong> — 과학중점 + 최다 과목 선택권 + 1등급 자리 22명. 수시 1순위.</p>
-      </div>
-      <div class="card">
-        <h4>📚 빡센 관리 속 학종</h4>
-        <p style="font-size:14.5px;color:var(--ink-2);margin:0"><strong>미림여고 · 서울문영여고</strong> — 생기부·세특 밀착 관리. 최상위권에서 버틸 성실함이 전제.</p>
-      </div>
-      <div class="card">
-        <h4>🎯 내신 등급 안정 확보</h4>
-        <p style="font-size:14.5px;color:var(--ink-2);margin:0"><strong>당곡고 · 광신고</strong> — 인원이 많고 수행 비중이 높아 5등급제 등급 방어에 유리.</p>
-      </div>
+    <h3><span class="n">2.2</span>성향별 추천</h3>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 2. 성향별 학교 선택 기준</caption>
+        <thead><tr><th>성향</th><th>추천 학교</th><th>근거</th></tr></thead>
+        <tbody>
+          <tr><td class="k">이과 · 균형형</td><td>숭의여고</td><td>과학중점 + 최다 과목 선택권 + 1등급 자리 22명. 수시 1순위.</td></tr>
+          <tr><td class="k">빡센 관리 속 학종</td><td>미림여고 · 서울문영여고</td><td>생기부·세특 밀착 관리. 최상위권에서 버틸 성실함이 전제.</td></tr>
+          <tr><td class="k">내신 등급 안정 확보</td><td>당곡고 · 광신고</td><td>인원이 많고 수행 비중이 높아 5등급제 등급 방어에 유리.</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <!-- 03 9학군 vs 8학군 -->
+  <!-- ══════════ 03 9학군 vs 8학군 ══════════ -->
   <section id="district">
     <div class="sec-head">
-      <span class="sec-kicker">Section 03</span>
-      <h2>동작·관악(9학군) vs 반포·서초(8학군)</h2>
-      <p>“어디가 더 유리한가”의 답은 목표가 수시인지, 수능까지 포함하는지에 따라 갈립니다.</p>
-    </div>
-
-    <div class="grid g2" style="margin-bottom:20px">
-      <div class="card" style="border-top:3px solid var(--good)">
-        <h4 style="color:var(--good)">수시(내신·학종) 현역 승률 → 동작·관악</h4>
-        <p style="font-size:14.5px;color:var(--ink-2);margin:0">같은 실력이면 전 과목 1등급 방어 가능성이 높고, 학교가 수시·생기부에 역량을 집중합니다.</p>
-      </div>
-      <div class="card" style="border-top:3px solid var(--accent)">
-        <h4 style="color:var(--accent)">수능(정시)까지 보는 최상위 환경 → 반포</h4>
-        <p style="font-size:14.5px;color:var(--ink-2);margin:0">학년 인원·면학 분위기·학원가 접근성이 압도적이고, 내신이 흔들렸을 때 정시로 전환하는 뒷심이 강합니다.</p>
+      <div class="sec-num">03</div>
+      <div>
+        <div class="sec-kicker">Section 03 · District Comparison</div>
+        <h2>동작·관악(9학군) vs 반포·서초(8학군)</h2>
+        <p>“어디가 더 유리한가”의 답은 목표가 수시인지, 수능까지 포함하는지에 따라 갈립니다.</p>
       </div>
     </div>
 
-    <h3>핵심 변수 — 내신 5등급제</h3>
-    <div class="card">
-      <p>9등급제에서는 내신 2~3등급을 받아도 학종으로 비벼볼 여지가 있었습니다. 그러나 5등급제에서는 <strong>1등급(상위 10%)을 놓치면 곧바로 2등급(11~34%)</strong>으로 묶입니다. 등급 간 인원 폭이 넓어져 ‘1등급 방어’의 가치가 커졌습니다.</p>
-      <div class="govisual" aria-hidden="true">
-        <div class="gbar g1"><b>1등급</b>10%</div>
-        <div class="gbar g2"><b>2등급</b>24%</div>
-        <div class="gbar g3"><b>3등급</b>32%</div>
-        <div class="gbar g4"><b>4등급</b>24%</div>
-        <div class="gbar g5"><b>5등급</b>10%</div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="panel accent-top">
+        <h4>수시(내신·학종) 현역 승률 → 동작·관악</h4>
+        <p style="font-size:14.5px">같은 실력이면 전 과목 1등급 방어 가능성이 높고, 학교가 수시·생기부에 역량을 집중합니다.</p>
       </div>
-      <p class="tb-note" style="margin-top:4px">5등급제 등급별 인원 비율(일반적 기준). 1등급은 상위 10%, 2등급은 11~34% 구간입니다.</p>
+      <div class="panel accent-top">
+        <h4>수능(정시)까지 보는 최상위 환경 → 반포</h4>
+        <p style="font-size:14.5px">학년 인원·면학 분위기·학원가 접근성이 압도적이고, 내신이 흔들렸을 때 정시로 전환하는 뒷심이 강합니다.</p>
+      </div>
     </div>
 
-    <h3>반포권 3개교 규모</h3>
-    <div class="table-scroll">
-      <table>
-        <caption>표 2. 반포·서초(8학군) 주요 여고·공학 학년 규모와 1등급 자리</caption>
-        <thead>
-          <tr><th>학교</th><th>구분</th><th>학년 인원(추정)</th><th>1등급 자리(10%)</th><th>성격</th></tr>
-        </thead>
+    <h3><span class="n">3.1</span>핵심 변수 — 내신 5등급제</h3>
+    <p>9등급제에서는 내신 2~3등급을 받아도 학종으로 비벼볼 여지가 있었습니다. 그러나 5등급제에서는 <strong>1등급(상위 10%)을 놓치면 곧바로 2등급(11~34%)</strong>으로 묶입니다. 등급 간 인원 폭이 넓어져 ‘1등급 방어’의 가치가 커졌습니다. 자세한 수치와 여파는 07에서 다룹니다.</p>
+
+    <h3><span class="n">3.2</span>반포권 3개교 규모</h3>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 3. 반포·서초(8학군) 주요 여고·공학 학년 규모와 1등급 자리</caption>
+        <thead><tr><th>학교</th><th>구분</th><th class="n">학년 인원(추정)</th><th class="n">1등급 자리(10%)</th><th>성격</th></tr></thead>
         <tbody>
-          <tr><td class="school">세화여고</td><td>사립 여고</td><td class="num-cell">약 340명</td><td class="num-cell" style="color:var(--brand-2)">약 34명</td><td>최상위권 밀집, 학원가 인접</td></tr>
-          <tr><td class="school">서문여고</td><td>사립 여고</td><td class="num-cell">약 300명</td><td class="num-cell" style="color:var(--brand-2)">약 30명</td><td>정시·N수 비중 높은 편</td></tr>
-          <tr><td class="school">반포고</td><td>공립 공학</td><td class="num-cell">약 250명</td><td class="num-cell" style="color:var(--brand-2)">약 25명</td><td>면학 분위기·접근성 우수</td></tr>
+          <tr><td class="k">세화여고</td><td>사립 여고</td><td class="n">약 340명</td><td class="n" style="color:var(--navy-2)">약 34명</td><td>최상위권 밀집, 학원가 인접</td></tr>
+          <tr><td class="k">서문여고</td><td>사립 여고</td><td class="n">약 300명</td><td class="n" style="color:var(--navy-2)">약 30명</td><td>정시·N수 비중 높은 편</td></tr>
+          <tr><td class="k">반포고</td><td>공립 공학</td><td class="n">약 250명</td><td class="n" style="color:var(--navy-2)">약 25명</td><td>면학 분위기·접근성 우수</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="tb-note">※ 인원은 학년당 추정치이며 매년 변동됩니다. 인원이 많아 1등급 자리 수는 넓지만, 그 자리를 두고 경쟁하는 최상위권 밀도가 훨씬 높습니다.</p>
+    <p class="tb-note">인원은 학년당 추정치이며 매년 변동됩니다. 인원이 많아 1등급 자리 수는 넓지만, 그 자리를 두고 경쟁하는 최상위권 밀도가 훨씬 높습니다.</p>
 
-    <h3>항목별 비교</h3>
-    <div class="table-scroll">
-      <table>
-        <caption>표 3. 동작·관악(9학군) vs 반포·서초(8학군) 유불리</caption>
-        <thead>
-          <tr><th>항목</th><th>동작·관악 (9학군)</th><th>반포·서초 (8학군)</th><th>유리한 쪽</th></tr>
-        </thead>
+    <h3><span class="n">3.3</span>항목별 비교</h3>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 4. 동작·관악(9학군) vs 반포·서초(8학군) 유불리</caption>
+        <thead><tr><th>항목</th><th>동작·관악 (9학군)</th><th>반포·서초 (8학군)</th><th>유리한 쪽</th></tr></thead>
         <tbody>
           <tr>
-            <td class="school">5등급제 1등급 방어</td>
+            <td class="k">5등급제 1등급 방어</td>
             <td>학년 인원이 155~240명대로 상대적으로 넓은 편. 같은 실력이면 전 과목 1등급 가능성이 높음.</td>
             <td>최상위권 밀집으로 1등급 컷이 극도로 치열. 5등급제 시행 후 고1 전출이 늘었다는 관측.</td>
-            <td><strong style="color:var(--good)">동작·관악</strong></td>
+            <td class="nowrap"><strong>동작·관악</strong></td>
           </tr>
           <tr>
-            <td class="school">학교의 진학 지원 성격</td>
+            <td class="k">학교의 진학 지원 성격</td>
             <td>수시·생기부(세특·탐구) 관리에 학교 역량을 집중.</td>
             <td>서울대·의대 실적은 화려하나 정시·N수 트랙 비중이 큼.</td>
-            <td><strong style="color:var(--good)">동작·관악</strong></td>
+            <td class="nowrap"><strong>동작·관악</strong></td>
           </tr>
           <tr>
-            <td class="school">학년 규모·면학 환경</td>
+            <td class="k">학년 규모·면학 환경</td>
             <td>학교별 155~240명대, 면학 분위기 좋은 학교 다수.</td>
             <td>250~340명대 대규모 + 반포·대치 학원가 접근성 압도적.</td>
-            <td><strong style="color:var(--accent)">반포</strong></td>
+            <td class="nowrap"><strong>반포</strong></td>
           </tr>
           <tr>
-            <td class="school">수능 최저 대응</td>
+            <td class="k"><span class="term" data-term="수능최저">수능 최저</span> 대응</td>
             <td>수시 중심이라 수능 최저는 개인 준비 비중이 큼.</td>
             <td>모의고사·수능 상위권 층이 두꺼워 최저 기준 맞추기 유리.</td>
-            <td><strong style="color:var(--accent)">반포</strong></td>
+            <td class="nowrap"><strong>반포</strong></td>
           </tr>
           <tr>
-            <td class="school">내신 흔들렸을 때</td>
+            <td class="k">내신 흔들렸을 때</td>
             <td>정시로 전환할 경우 학교 내 수능 지원은 상대적으로 얇음.</td>
             <td>정시·재수로 자연스럽게 넘어가는 구조, 뒷심 강함.</td>
-            <td><strong style="color:var(--accent)">반포</strong></td>
+            <td class="nowrap"><strong>반포</strong></td>
           </tr>
           <tr>
-            <td class="school">졸업생 공시 ‘기타(진학 외)’</td>
+            <td class="k">졸업생 공시 ‘기타(진학 외)’</td>
             <td>상대적으로 낮음 — 재학 중 진학 중심.</td>
-            <td>45~50%대 — 정시·N수 비중이 큰 구조.</td>
-            <td><strong style="color:var(--good)">동작·관악</strong></td>
+            <td>45~50%대 — 정시·<span class="term" data-term="N수">N수</span> 비중이 큰 구조.</td>
+            <td class="nowrap"><strong>동작·관악</strong></td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="callout" style="margin-top:18px">
-      <b>정리 —</b> 중학교 상위권을 바탕으로 고교 1등급을 지켜 <b>수시 현역 합격</b>을 노린다면 <b>동작·관악</b>이 훨씬 전략적입니다.
-      주변 분위기에 자극받아 <b>수능·정시 경쟁력까지</b> 끌어올리고 싶다면 <b>반포</b>가 맞습니다.
+    <div class="note">
+      <b>정리 —</b> 중학교 상위권을 바탕으로 고교 1등급을 지켜 <b>수시 현역 합격</b>을 노린다면 <b>동작·관악</b>이 훨씬 전략적입니다. 주변 분위기에 자극받아 <b>수능·정시 경쟁력까지</b> 끌어올리고 싶다면 <b>반포</b>가 맞습니다. 이 ‘정시 강세’가 실제로 무엇을 뜻하는지는 05에서 따로 정리합니다.
     </div>
   </section>
 
-  <!-- 04 상위 11개 대학 -->
+  <!-- ══════════ 04 상위 11개 대학 ══════════ -->
   <section id="admission">
     <div class="sec-head">
-      <span class="sec-kicker">Section 04</span>
-      <h2>서울 상위 11개 대학의 수시·정시 구조</h2>
-      <p>서울·연세·고려·서강·성균관·한양·중앙·경희·이화여·한국외·서울시립 — 2028 시행계획 기준입니다.</p>
+      <div class="sec-num">04</div>
+      <div>
+        <div class="sec-kicker">Section 04 · Admission Structure</div>
+        <h2>서울 상위 11개 대학의 수시·정시 구조</h2>
+        <p>서울·연세·고려·서강·성균관·한양·중앙·경희·이화여·한국외·서울시립 — 2028 시행계획 기준입니다.</p>
+      </div>
     </div>
 
-    <h3>선발 비율</h3>
-    <div class="card">
-      <div class="bar" role="img" aria-label="수시 약 62퍼센트, 정시 약 38퍼센트">
-        <span class="b1" style="width:62%">수시 약 62%</span>
-        <span class="b2" style="width:38%">정시 약 38%</span>
+    <h3><span class="n">4.1</span>선발 비율</h3>
+    <div class="panel">
+      <div class="scale" style="margin-top:0">
+        <div class="scale-row">
+          <div class="scale-label"><span>수시 약 62%</span><span>정시 약 38%</span></div>
+          <div class="scale-bar" role="img" aria-label="수시 약 62퍼센트, 정시 약 38퍼센트">
+            <span class="s3" style="width:62%"><i>수시 62%</i></span>
+            <span class="s1" style="width:38%"><i>정시 38%</i></span>
+          </div>
+        </div>
       </div>
-      <div class="legend">
-        <span><i style="background:#3f78cf"></i>수시 — 학종 36% · 교과 11% · 논술 8% · 실기 등 5~7%</span>
-        <span><i style="background:#2b4a76"></i>정시 — 약 38%</span>
-      </div>
-      <p style="margin-top:14px;font-size:14.5px;color:var(--ink-2)">
-        서울대(약 31~33%)·연세대(약 31%)·한양대(약 30~31%)가 정시를 줄이고 수시를 늘렸고,
-        고려·서강·성균관·중앙·경희·외대·시립대는 약 40%를 유지합니다.
-        참고로 <strong>전국 평균은 수시 80.8% : 정시 19.2%</strong>로, 상위 11개 대학은 정시 비중이 전국 평균의 두 배 수준입니다.
+      <p style="font-size:13.5px;color:var(--slate);margin-top:12px">수시 — <span class="term" data-term="학종">학종</span> 36% · <span class="term" data-term="교과전형">교과</span> 11% · <span class="term" data-term="논술전형">논술</span> 8% · 실기 등 5~7% / 정시 — 약 38%</p>
+      <p style="font-size:14.5px;margin-top:12px">
+        서울대(약 31~33%)·연세대(약 31%)·한양대(약 30~31%)가 정시를 줄이고 수시를 늘렸고, 고려·서강·성균관·중앙·경희·외대·시립대는 약 40%를 유지합니다. 참고로 <strong>전국 평균은 수시 80.8% : 정시 19.2%</strong>로, 상위 11개 대학은 정시 비중이 전국 평균의 두 배 수준입니다.
       </p>
     </div>
 
-    <h3>수시 전형별 구성</h3>
-    <div class="table-scroll">
-      <table>
-        <caption>표 4. 상위 11개 대학 수시 전형별 비중과 변화 (2028 시행계획)</caption>
-        <thead>
-          <tr><th>전형</th><th>비중</th><th>평가 방식</th><th>핵심 변화</th></tr>
-        </thead>
+    <h3><span class="n">4.2</span>수시 전형별 구성</h3>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 5. 상위 11개 대학 수시 전형별 비중과 변화 (2028 시행계획)</caption>
+        <thead><tr><th>전형</th><th class="n">비중</th><th>평가 방식</th><th>핵심 변화</th></tr></thead>
         <tbody>
           <tr>
-            <td class="school">학생부종합</td>
-            <td class="num-cell" style="color:var(--brand);font-size:17px">약 36%</td>
+            <td class="k">학생부종합</td>
+            <td class="n">약 36%</td>
             <td>5등급제 내신 + 세특·과목 선택·탐구 깊이 정성평가 + 면접(서울·연·고 등)</td>
             <td>가장 큰 문. 5등급제 변별력 보완을 위해 세특·과목 선택의 정성평가 비중이 확대.</td>
           </tr>
           <tr>
-            <td class="school">학생부교과</td>
-            <td class="num-cell" style="color:var(--brand);font-size:17px">약 11%</td>
-            <td>교과 60~90% + 서류·교과정성·출결 10~40%, 대부분 수능 최저 적용</td>
+            <td class="k">학생부교과</td>
+            <td class="n">약 11%</td>
+            <td>교과 60~90% + 서류·교과정성·출결 10~40%, 대부분 <span class="term" data-term="수능최저">수능 최저</span> 적용</td>
             <td><strong>‘내신 100%’ 완전 폐지.</strong> 서울대(미운영) 제외 전 대학이 정성·출결 요소를 합산. 연·고·서·성·한·중·경희 등은 재학생 제한.</td>
           </tr>
           <tr>
-            <td class="school">논술</td>
-            <td class="num-cell" style="color:var(--brand);font-size:17px">약 8%</td>
+            <td class="k">논술</td>
+            <td class="n">약 8%</td>
             <td>논술 점수 중심 + 대부분 수능 최저</td>
             <td>서울대 제외 10개교 운영. 서강·중앙·한양대는 교과·출결 10~20% 반영.</td>
           </tr>
           <tr>
-            <td class="school">실기 등</td>
-            <td class="num-cell" style="color:var(--ink-2);font-size:17px">5~7%</td>
+            <td class="k">실기 등</td>
+            <td class="n">5~7%</td>
             <td>실기·특기 중심</td>
             <td>예체능 계열 중심.</td>
           </tr>
@@ -821,35 +774,27 @@ footer li{margin-bottom:4px}
       </table>
     </div>
 
-    <h3>정시 — ‘수능 100%’가 줄어드는 중</h3>
-    <div class="callout warn">
+    <h3><span class="n">4.3</span>정시 — ‘수능 100%’가 줄어드는 중</h3>
+    <div class="note caution">
       상위 11개 대학 중 <b>한국외대를 제외한 10개 대학</b>이 정시 일반전형에서도 학생부를 <b>10~40%</b> 반영합니다.
     </div>
-    <div class="table-scroll">
-      <table>
-        <caption>표 5. 정시 일반전형 학생부 반영 방식 (2028 시행계획)</caption>
-        <thead>
-          <tr><th>반영 방식</th><th>대학</th><th>반영 내용</th></tr>
-        </thead>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 6. 정시 일반전형 학생부 반영 방식 (2028 시행계획)</caption>
+        <thead><tr><th>반영 방식</th><th>대학</th><th>반영 내용</th></tr></thead>
         <tbody>
           <tr>
-            <td class="school">정성 반영<small>세특·서류</small></td>
+            <td class="k">정성 반영<br><small>세특·서류</small></td>
             <td>서울대 · 연세대 · 한양대 · 이화여대 · 중앙대</td>
-            <td>
-              서울대 2단계 교과 40% · 연세대 서류 10% · 한양대 학생부 10% ·
-              이화여대 수능-학생부 서류 15% · 중앙대 수능 67% + 서류 33%
-            </td>
+            <td>서울대 2단계 교과 40% · 연세대 서류 10% · 한양대 학생부 10% · 이화여대 수능-학생부 서류 15% · 중앙대 수능 67% + 서류 33%</td>
           </tr>
           <tr>
-            <td class="school">정량 반영<small>교과·출결</small></td>
+            <td class="k">정량 반영<br><small>교과·출결</small></td>
             <td>고려대 · 서강대 · 경희대 · 서울시립대</td>
-            <td>
-              고려대 교과우수 교과 20% · 서강대 지역균형 교과 10% + 출결 10% ·
-              경희대 학생부형 10% · 서울시립대 교과 18% + 출결 2%
-            </td>
+            <td>고려대 교과우수 교과 20% · 서강대 지역균형 교과 10% + 출결 10% · 경희대 학생부형 10% · 서울시립대 교과 18% + 출결 2%</td>
           </tr>
           <tr>
-            <td class="school">미반영</td>
+            <td class="k">미반영</td>
             <td>한국외대</td>
             <td>정시 일반전형은 수능 성적 중심.</td>
           </tr>
@@ -857,34 +802,32 @@ footer li{margin-bottom:4px}
       </table>
     </div>
 
-    <h3>수시와 정시, 시험 성격의 차이</h3>
-    <div class="table-scroll">
-      <table>
-        <caption>표 6. 내신(수시) vs 통합형 수능(정시) 시험 성격 비교</caption>
-        <thead>
-          <tr><th>구분</th><th>내신 (수시)</th><th>통합형 수능 (정시, 2028 개편)</th></tr>
-        </thead>
+    <h3><span class="n">4.4</span>수시와 정시, 시험 성격의 차이</h3>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 7. 내신(수시) vs 통합형 수능(정시) 시험 성격 비교</caption>
+        <thead><tr><th>구분</th><th>내신 (수시)</th><th>통합형 수능 (정시, 2028 개편)</th></tr></thead>
         <tbody>
-          <tr><td class="school">범위</td><td>학기별로 좁은 범위 — 학교 수업에 밀착</td><td>고교 전 범위 — 넓고 낯선 지문까지</td></tr>
-          <tr><td class="school">평가 구성</td><td>중간·기말 + 수행평가(서·논술형 30~40%대, 수행 20~40%)</td><td>수능 1회 성적 + 일부 대학 학생부 10~40%</td></tr>
-          <tr><td class="school">요구 역량</td><td>꾸준함 · 성실함 · 서술·정리 역량</td><td>추론력 · 집중력 · 시간 관리</td></tr>
-          <tr><td class="school">경쟁 구도</td><td>같은 학교·학년 재학생 중심 (현역 승률 높음)</td><td>N수생 합류로 체감 난도 상승</td></tr>
-          <tr><td class="school">과목 선택</td><td>학교 교육과정 내 선택</td><td>문·이과 선택 폐지, 전원 동일 과목</td></tr>
+          <tr><td class="k">범위</td><td>학기별로 좁은 범위 — 학교 수업에 밀착</td><td>고교 전 범위 — 넓고 낯선 지문까지</td></tr>
+          <tr><td class="k">평가 구성</td><td>중간·기말 + 수행평가(서·논술형 30~40%대, 수행 20~40%)</td><td>수능 1회 성적 + 일부 대학 학생부 10~40%</td></tr>
+          <tr><td class="k">요구 역량</td><td>꾸준함 · 성실함 · 서술·정리 역량</td><td>추론력 · 집중력 · 시간 관리</td></tr>
+          <tr><td class="k">경쟁 구도</td><td>같은 학교·학년 재학생 중심 (현역 승률 높음)</td><td>N수생 합류로 체감 난도 상승</td></tr>
+          <tr><td class="k">과목 선택</td><td>학교 교육과정 내 선택</td><td>문·이과 선택 폐지, 전원 동일 과목</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3>통합형 수능 과목 구성 (2028 개편)</h3>
+    <h3><span class="n">4.5</span>통합형 수능 과목 구성 (2028 개편)</h3>
     <div class="grid g2">
-      <div class="card">
+      <div class="panel">
         <h4>국어 · 수학 · 영어</h4>
         <ul class="clean">
           <li><strong>국어</strong> 화법과 언어 · 독서와 작문 · 문학</li>
-          <li><strong>수학</strong> 대수 · 미적분Ⅰ · 확률과 통계 <span style="color:var(--ink-3)">(심화수학 제외)</span></li>
+          <li><strong>수학</strong> 대수 · 미적분Ⅰ · 확률과 통계 (심화수학 제외)</li>
           <li><strong>영어</strong> 절대평가 유지 · <strong>한국사</strong> 기존과 동일</li>
         </ul>
       </div>
-      <div class="card">
+      <div class="panel">
         <h4>탐구 — 통합사회 + 통합과학</h4>
         <ul class="clean">
           <li>문·이과 구분 없이 <strong>통합사회와 통합과학을 모두 응시</strong></li>
@@ -894,11 +837,414 @@ footer li{margin-bottom:4px}
       </div>
     </div>
 
-    <div class="callout good" style="margin-top:18px">
-      <b>그래서 준비 순서는 —</b> 상위 11개 대학은 수시(특히 학종 36%) 비중이 가장 크고, 교과·정시로 가더라도 학생부가 반영되며,
-      수시에도 대부분 수능 최저가 걸립니다. 결국 <b>내신 · 세특 · 수능 기본기</b>를 함께 가져가는 것이 기본 전제입니다.
-      중학생 단계에서는 특정 트랙을 정하기보다 <b>수학·영어 기본기와 독서·탐구 습관</b>을 쌓는 편이 어떤 선택에도 대응하기 좋습니다.
+    <div class="note" style="margin-top:18px">
+      <b>준비 순서 —</b> 상위 11개 대학은 수시(특히 학종 36%) 비중이 가장 크고, 교과·정시로 가더라도 학생부가 반영되며, 수시에도 대부분 수능 최저가 걸립니다. 결국 <b>내신 · 세특 · 수능 기본기</b>를 함께 가져가는 것이 전제입니다. 중학생 단계에서는 특정 트랙을 정하기보다 <b>수학·영어 기본기와 독서·탐구 습관</b>을 쌓는 편이 어떤 선택에도 대응하기 좋습니다.
     </div>
+  </section>
+
+  <!-- ══════════ 05 일정과 정시 강세 ══════════ -->
+  <section id="calendar">
+    <div class="sec-head">
+      <div class="sec-num">05</div>
+      <div>
+        <div class="sec-kicker">Section 05 · Calendar &amp; Strategy</div>
+        <h2>연간 세부 일정과 ‘반포 정시 강세’의 정확한 의미</h2>
+        <p>수시와 정시는 병행 지원이 아니라 순차 구조입니다. 일정의 골격을 알아야 ‘정시 강세’라는 표현이 무엇을 뜻하는지도 정확해집니다.</p>
+      </div>
+    </div>
+
+    <h3><span class="n">5.1</span>1·2차전 구조와 ‘수시 납치’</h3>
+    <p>한 학년도의 입시는 <span class="term" data-term="수시">수시</span>와 <span class="term" data-term="정시">정시</span>를 동시에 고르는 방식이 아닙니다. 수시에서 최대 6회 지원하고, 여기서 전부 불합격해야 정시로 넘어가 가·나·다군 각 1회, 최대 3회를 지원하는 <strong>1차전·2차전 구조</strong>입니다.</p>
+    <div class="note caution">
+      <b>핵심 원칙 —</b> 수시에서 <span class="term" data-term="충원">최초합격 또는 충원(추가)합격</span>을 받으면 <b>등록 여부와 무관하게</b> 해당 학년도 정시·<span class="term" data-term="추가모집">추가모집</span>에 지원할 수 없습니다. 등록을 포기해도 정시 기회는 돌아오지 않습니다.
+    </div>
+    <ul class="clean">
+      <li><strong>예외 — 특별법 설치 대학.</strong> KAIST 등 과학기술원, 사관학교, 경찰대, 한예종 등은 수시 6회 제한에서 제외되고, 수시 합격 후에도 일반대 정시 지원이 가능합니다. 이 예외는 일반 4년제 지원 설계에는 적용되지 않습니다.</li>
+      <li><strong>‘수시 납치’의 발생 구조.</strong> 정시를 목표로 하면서 수시에 하향·안정 지원을 섞으면, 예상보다 낮은 곳에 합격해 정시 도전권을 잃는 경우가 생깁니다. 이를 피하려는 학생이 쓰는 방식이 <strong>수시를 상향 위주로만 채우는 것</strong>입니다.</li>
+      <li><strong>일정상의 부담.</strong> 이 구조에서는 정시를 노리는 학생도 12월 말까지 합격·불합격 통보를 기다려야 하고, 수시 합격 통보가 늦게 오면 정시 원서접수(1월 초) 직전까지 진로가 확정되지 않습니다.</li>
+    </ul>
+
+    <h3><span class="n">5.2</span>2028학년도 대교협 확정 세부 일정</h3>
+    <p class="lead-in">2028 대입 개편이 처음 적용되는 학년도의 확정 일정입니다(고3 8월 ~ 이듬해 2월). 이후 학년도도 같은 골격을 따를 가능성이 높아, 2032학년도 입시를 준비하는 단계에서 일정 감각을 잡는 기준으로 쓸 수 있습니다.</p>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 8. 2028학년도 대입 연간 세부 일정 (대교협 확정)</caption>
+        <thead><tr><th class="nowrap">시기</th><th>일정</th><th>내용 · 비고</th></tr></thead>
+        <tbody>
+          <tr class="grp"><th colspan="3">수시 이전 · 고3 2학기</th></tr>
+          <tr><td class="k nowrap">8월 말</td><td>하반기 수능 모의평가 · 학생부 마감</td><td>2028 개편으로 하반기 모의평가 신설. 학생부는 8/31 마감.</td></tr>
+          <tr class="grp"><th colspan="3">수시</th></tr>
+          <tr><td class="k nowrap">9/20~9/23</td><td>수시 원서접수</td><td>3일 이상 운영, 최대 6회 지원.</td></tr>
+          <tr><td class="k nowrap">9/24~12/20</td><td>수시 전형기간 (88일)</td><td>수능 전 면접·논술 → 11월 중순 수능 → 수능 후 논술·면접 집중 → 12/10경 수능 성적 통지.</td></tr>
+          <tr><td class="k nowrap">12/21</td><td>수시 최초합격 발표</td><td>이 시점의 합격으로 정시 지원권이 소멸.</td></tr>
+          <tr><td class="k nowrap">12/22~12/24</td><td>수시 등록</td><td>미등록 인원이 충원 대상이 됨.</td></tr>
+          <tr><td class="k nowrap">12/26~12/30</td><td>수시 충원합격 통보</td><td>추가합격. 합격 시 정시 지원 불가.</td></tr>
+          <tr><td class="k nowrap">12/31</td><td>수시 등록 마감</td><td>—</td></tr>
+          <tr class="grp"><th colspan="3">정시</th></tr>
+          <tr><td class="k nowrap">1/3~1/6</td><td>정시 원서접수</td><td>가·나·다군 각 1회, 최대 3회.</td></tr>
+          <tr><td class="k nowrap">1/10~1/17</td><td>가군 전형기간 (8일)</td><td rowspan="3">군별 8일씩 순차 진행. 대학별 고사·면접은 해당 기간에 배치.</td></tr>
+          <tr><td class="k nowrap">1/18~1/25</td><td>나군 전형기간 (8일)</td></tr>
+          <tr><td class="k nowrap">1/31~2/7</td><td>다군 전형기간 (8일)</td></tr>
+          <tr><td class="k nowrap">2/10</td><td>정시 최초합격 발표</td><td>—</td></tr>
+          <tr><td class="k nowrap">2/11~2/14</td><td>정시 등록</td><td>—</td></tr>
+          <tr><td class="k nowrap">2/15~2/20</td><td>정시 충원합격 통보</td><td>—</td></tr>
+          <tr><td class="k nowrap">2/21</td><td>정시 등록 마감</td><td>—</td></tr>
+          <tr class="grp"><th colspan="3">추가모집</th></tr>
+          <tr><td class="k nowrap">2/22~2/29</td><td>추가모집 (8일)</td><td>수시·정시 미합격자 또는 정시 등록 포기자가 대상. 횟수 제한 없음.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tb-note">날짜는 2028학년도 기준이며, 학년도별로 며칠씩 조정될 수 있습니다. 원서접수·등록 기간의 마감 시각은 대학별로 다르므로 모집요강으로 확인해야 합니다.</p>
+
+    <h3><span class="n">5.3</span>‘반포 등 최상위권 학교의 정시 강세’ 해석</h3>
+    <p>이 표현은 “수시와 정시를 동시에 고른다”는 뜻이 아닙니다. 5.1의 구조 위에서 다음과 같은 전략이 강하게 작동한다는 의미입니다.</p>
+    <ul class="num">
+      <li><strong>내신이 밀리면 수시를 ‘상향 6장’으로만 씁니다.</strong> 붙으면 좋고, 붙지 않으면 정시로 넘어가는 구성입니다. 안정·하향 지원을 넣지 않으므로 <span class="term" data-term="수시 납치">수시 납치</span>로 정시 기회를 잃는 위험을 줄입니다.</li>
+      <li><strong>수능 실력으로 승부합니다.</strong> 높은 수능 성적과, 학원가·경쟁 환경이 만들어 주는 상위권 층의 두께가 정시 경쟁력의 실체입니다.</li>
+      <li><strong>필요하면 N수까지 포함해 설계합니다.</strong> 반포권 고교 졸업생 공시의 ‘기타(진학 외)’ 비율이 45~50%대라는 점은 재학 중 진학보다 정시·재수 트랙이 두껍다는 신호로 읽힙니다.</li>
+    </ul>
+    <div class="note">
+      <b>해석의 한계 —</b> 이 구조는 수능 최상위권에서 성립합니다. 정시는 N수생이 합류해 체감 난도가 높고, 상위 11개 대학 정시 비중이 30%대로 줄어든 대학도 있습니다. 또 수시를 전부 상향으로 쓰면 12월 말까지 합격 가능성이 열려 있지 않아, 심리적·시간적 부담이 큽니다. ‘정시 강세’는 전략의 이름이지 안전판이 아닙니다.
+    </div>
+  </section>
+
+  <!-- ══════════ 06 지역 쏠림과 블라인드 ══════════ -->
+  <section id="region">
+    <div class="sec-head">
+      <div class="sec-num">06</div>
+      <div>
+        <div class="sec-kicker">Section 06 · Regional Distribution</div>
+        <h2>대학권역별 지역 쏠림과 고교 블라인드 평가의 역설</h2>
+        <p>2026년 공시와 국정감사 제출 자료 기준. 상위권 대학일수록 서울 출신 비중이 높고, 블라인드 평가 도입 이후에도 일반고 비중은 오히려 낮아졌습니다.</p>
+      </div>
+    </div>
+
+    <h3><span class="n">6.1</span>상위 11개교 신입생의 지역 구성 (2026학년도 전체 신입생)</h3>
+    <p>인서울 4년제 43개교 전체로는 서울 출신이 29.9%, 비서울이 70.1%입니다. 그런데 상위권 대학으로 올라갈수록 서울 비중이 올라갑니다.</p>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 9. 주요 대학 신입생의 서울 출신 비중 (2026학년도, 높은 순)</caption>
+        <thead><tr><th>대학</th><th class="n">서울 출신</th><th class="n">비서울</th><th>비고</th></tr></thead>
+        <tbody>
+          <tr><td class="k">서울대</td><td class="n">35.7%</td><td class="n">64.3%</td><td>상위 11개교 중 최고</td></tr>
+          <tr><td class="k">연세대</td><td class="n">31.4%</td><td class="n">68.6%</td><td>—</td></tr>
+          <tr><td class="k">한양대</td><td class="n">30.8%</td><td class="n">69.2%</td><td>—</td></tr>
+          <tr><td class="k">이화여대</td><td class="n">29.9%</td><td class="n">70.1%</td><td>인서울 43개교 전체 평균과 같은 수준</td></tr>
+          <tr><td class="k">고려대</td><td class="n">28.4%</td><td class="n">71.6%</td><td>—</td></tr>
+          <tr><td class="k">성균관대</td><td class="n">28.3%</td><td class="n">71.7%</td><td>—</td></tr>
+          <tr><td class="k">중앙대</td><td class="n">25.6%</td><td class="n">74.4%</td><td>—</td></tr>
+          <tr><td class="k">한국외대</td><td class="n">25.5%</td><td class="n">74.5%</td><td>—</td></tr>
+          <tr><td class="k">서강대</td><td class="n">23.5%</td><td class="n">76.5%</td><td>—</td></tr>
+          <tr><td class="k">경희대</td><td class="n">22.9%</td><td class="n">77.1%</td><td>상위 10개교 중 최저</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tb-note">2026학년도 전체 신입생 기준. 상위 11개교 전체의 수시·정시별, 자치구별 세분화 자료는 일괄 공개되지 않았고, 서울시립대는 이 집계에서 대학별 수치가 별도 공개되지 않아 표에서 제외했습니다. 인서울 4년제 43개교 전체 서울 출신 비중은 29.9%입니다.</p>
+
+    <h3><span class="n">6.2</span>상위 5개교(서·연·고·성·한)와 SKY</h3>
+    <div class="kpi c3">
+      <div><b>5,872 → 6,784명</b><span>서·연·고·성·한 서울 출신 신입생, 2021 → 2026</span></div>
+      <div><b>+15.5%</b><span>정시 40% 룰 이후 5년간 증가율</span></div>
+      <div><b>31.4%</b><span>SKY 합산 서울 출신 (4년제 전체 평균 16.4%의 약 2배)</span></div>
+    </div>
+    <p>정시 40% 룰이 적용된 5년(2021→2026) 사이 상위 5개교의 서울 출신 신입생은 15.5% 늘었습니다. <span class="term" data-term="정시40">정시 40% 룰</span>은 정시 비중을 일정 수준 이상 유지하도록 한 장치였지만, 결과적으로 서울·수도권 학생의 상위권 진입이 더 두꺼워진 것으로 읽힙니다.</p>
+
+    <h3><span class="n">6.3</span>서울대 — 수시·정시, 그리고 서울시 내 격차</h3>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 10. 서울대 신입생의 수도권·서울 비중 (2026 최종등록 기준)</caption>
+        <thead><tr><th>구분</th><th class="n">수도권</th><th class="n">서울</th><th>비고</th></tr></thead>
+        <tbody>
+          <tr><td class="k">전체</td><td class="n">68.2%</td><td class="c">—</td><td>비수도권 31.8%</td></tr>
+          <tr><td class="k">수시</td><td class="n">약 59%</td><td class="n">28.5%</td><td>정시보다 수도권 비중이 20%p 이상 낮음</td></tr>
+          <tr><td class="k">정시</td><td class="n">약 80%</td><td class="n">45.1%</td><td>일반전형은 수도권 <strong>83.8%</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px">서울대 전체로는 수도권 68.2% : 비수도권 31.8%입니다. 그러나 전형별로 나누면 <strong>수시는 수도권 약 59%(서울 28.5%)</strong>, <strong>정시는 수도권 약 80%(일반전형 83.8%, 서울 단일 비중 45.1%)</strong>로 벌어집니다. 정시가 서울·수도권에 훨씬 유리한 구조입니다.</p>
+
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 11. 서울대 입학생의 서울시 내 지역 격차 (2026 기준)</caption>
+        <thead><tr><th>지표</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr><td class="k">강남 3구 집중</td><td>서울 출신 서울대생의 <strong>36.4%(486명)</strong>가 강남 3구 출신 — 영남권 5개 시도 전체(493명)와 맞먹는 규모.</td></tr>
+          <tr><td class="k">구 간 격차</td><td>강남구 295명 vs 중랑구 5명 — <strong>59배</strong>. 강남구 한 곳이 부산 전체(123명)의 2.4배.</td></tr>
+          <tr><td class="k">정시</td><td>강남 3구 비율 25.6%(331명)로, 비수도권 14개 시도 합계(301명)를 넘어섬.</td></tr>
+          <tr><td class="k">수시 <span class="term" data-term="지균">지역균형</span></td><td>강남 3구 비율 약 3% — 정시와 정반대의 분포.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">
+      <b>해석 —</b> 서울대에서 지역 격차를 완충하는 통로는 <b>수시 지역균형전형</b>입니다. 강남 3구 비율이 약 3%에 그치는 반면, 정시는 25.6%입니다. 고교 선택 단계에서 ‘정시로 상위권을 노린다’는 판단은 이 분포를 전제로 해야 합니다.
+    </div>
+
+    <h3><span class="n">6.4</span>고교 블라인드 평가 도입 전후 — ‘블라인드의 역설’</h3>
+    <p><span class="term" data-term="블라인드">고교 블라인드 평가</span>는 2021학년도에 도입되었습니다. 출신고 후광을 차단하려는 취지였지만, 서울대 수시 최초합격자의 학교 유형 구성은 반대 방향으로 움직였습니다.</p>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 12. 서울대 수시 최초합격자의 출신 고교 유형 변화</caption>
+        <thead><tr><th class="nowrap">학년도</th><th class="n">일반고(자공고 포함)</th><th class="n">영재학교</th><th>비고</th></tr></thead>
+        <tbody>
+          <tr><td class="k">2020</td><td class="n">53.8%</td><td class="n">10.4%</td><td>블라인드 도입 직전</td></tr>
+          <tr><td class="k">2021</td><td class="c">—</td><td class="n">12.0%</td><td>블라인드 첫 적용</td></tr>
+          <tr><td class="k">2023</td><td class="n">49.2%</td><td class="c">—</td><td>일반고 50% 아래로</td></tr>
+          <tr><td class="k">2025</td><td class="c">—</td><td class="n">17.1%</td><td>—</td></tr>
+          <tr><td class="k">2026</td><td class="n">49.8%</td><td class="n">19.5%</td><td>일반고 4년 연속 50% 미만 · 영재학교 역대 최고</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>일반고(자공고 포함) 비율은 2020학년도 53.8% → 2023학년도 49.2% → 2026학년도 49.8%로, 4년 연속 50%를 넘지 못했습니다. 반대로 <span class="term" data-term="영재학교">영재학교</span> 비율은 2020년 10.4% → 2021년 12.0% → 2025년 17.1% → 2026년 19.5%로 올라 역대 최고치를 기록했습니다.</p>
+    <div class="panel tint">
+      <h4>왜 그런가</h4>
+      <ul class="clean">
+        <li>고교명을 가려도 학생부의 <strong>심화 과목 이수, <span class="term" data-term="AP">AP</span>·<span class="term" data-term="R&amp;E">R&amp;E</span> 실적, 세특의 분량과 밀도</strong>로 학교 유형이 드러납니다.</li>
+        <li>반면 여건이 부족한 일반고의 맥락은 ‘가려진 정보’가 되어 참작하기 어려워졌습니다.</li>
+        <li>결과적으로 블라인드는 후광을 지운 만큼, <strong>학생부 안에 남는 격차</strong>를 더 크게 드러냈습니다.</li>
+      </ul>
+    </div>
+    <p style="margin-top:14px">9학군 일반고 재학생 입장에서 이 역설이 주는 실무적 결론은 분명합니다. 학교 유형으로 받던 가산이 사라진 자리에서, <span class="term" data-term="고교학점제">고교학점제</span> 아래 <strong>과목 선택의 깊이와 세특의 구체성</strong>을 개인이 직접 채워야 합니다. 미림여고가 과학 보통교과 전 과목을 열고 핵심 교과를 4학점으로 편성하는 이유도 이 지점과 맞닿아 있습니다.</p>
+  </section>
+
+  <!-- ══════════ 07 5등급제 ══════════ -->
+  <section id="grade5">
+    <div class="sec-head">
+      <div class="sec-num">07</div>
+      <div>
+        <div class="sec-kicker">Section 07 · Grading Reform</div>
+        <h2>내신 5등급제 전후 비교와 성취도(A~E) 판별법</h2>
+        <p>등급이 5단계로 줄면서 ‘1등급 방어’의 의미가 달라졌고, 성취도 A는 석차와 다른 축의 지표가 되었습니다.</p>
+      </div>
+    </div>
+
+    <h3><span class="n">7.1</span>적용 시점</h3>
+    <p><span class="term" data-term="5등급제">내신 5등급제</span>는 2025년 고1부터 시작되어, 2026년 현재 고1·고2에 적용 중입니다. 현 고2가 2028 대입의 첫 적용 세대이고, 2029년에 입학하는 학생은 고교 3년 전 과정을 5등급제로 보내게 됩니다.</p>
+
+    <h3><span class="n">7.2</span>9등급제 vs 5등급제 — 항목별 비교</h3>
+    <div class="tbl-wrap">
+      <table class="data">
+        <caption>표 13. 내신 제도 전후 비교(Before / After)</caption>
+        <thead><tr><th>항목</th><th>기존 (9등급제)</th><th>변경 (5등급제 · 2028~)</th><th>여파</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="k">등급 폭</td>
+            <td>1등급 4%, 2등급까지 누적 11%, 3등급까지 누적 23%</td>
+            <td>1등급 10%, 2등급까지 누적 34%, 3등급까지 누적 66%</td>
+            <td>1등급 문턱은 넓어졌으나, 2등급에 기존 2~4등급이 몰려 <strong>한 번 밀리면 내신만으로 역전이 어려움</strong>.</td>
+          </tr>
+          <tr>
+            <td class="k">내신 정보</td>
+            <td>석차등급 중심</td>
+            <td>전 과목 석차등급 + 절대평가 성취도(A~E) + 원점수 + 학교별 성취도 분포 비율</td>
+            <td>대학이 학교 간 난이도 차이를 가려낼 수 있는 정보가 늘어남.</td>
+          </tr>
+          <tr>
+            <td class="k">수시 교과전형</td>
+            <td>‘내신 100%’ 전형 존재</td>
+            <td>교과전형의 ‘내신 100%’ 폐지 — 세특·출결 정성평가 합산</td>
+            <td>등급만으로 끝나지 않고 학생부 전체가 개입.</td>
+          </tr>
+          <tr>
+            <td class="k">수능 최저</td>
+            <td>주로 교과·논술 전형에 적용</td>
+            <td>연세대(학종 추천형)·서강대(학종 일반Ⅱ) 등 <strong>학종에도 수능 최저 신설</strong></td>
+            <td>학종 지원자도 수능 기본기가 필요해짐.</td>
+          </tr>
+          <tr>
+            <td class="k">정시 학생부 반영</td>
+            <td>서울·연·고 등 일부 대학만 반영</td>
+            <td>상위 11개교 중 외대 제외 10곳이 10~40% 반영, 서울대 2단계 교과 20%→40% 확대</td>
+            <td>정시에서도 내신·출결이 변별 요소로 남음.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3><span class="n">7.3</span>등급 폭이 만드는 실제 경쟁</h3>
+    <div class="scale">
+      <div class="scale-row">
+        <div class="scale-label"><span>기존 9등급제</span><span>1등급 4% · 2등급까지 누적 11% · 3등급까지 누적 23%</span></div>
+        <div class="scale-bar" role="img" aria-label="9등급제 등급 분포: 1등급 4퍼센트, 2등급 7퍼센트, 3등급 12퍼센트 등">
+          <span class="s1" style="width:4%"></span>
+          <span class="s2" style="width:7%"></span>
+          <span class="s3" style="width:12%"></span>
+          <span class="s4" style="width:17%">4</span>
+          <span class="s5" style="width:20%">5</span>
+          <span class="s6" style="width:17%">6</span>
+          <span class="s7" style="width:12%">7</span>
+          <span class="s8" style="width:7%">8</span>
+          <span class="s9" style="width:4%"></span>
+        </div>
+      </div>
+      <div class="scale-row">
+        <div class="scale-label"><span>변경 5등급제 (2028~)</span><span>1등급 10% · 2등급까지 누적 34% · 3등급까지 누적 66%</span></div>
+        <div class="scale-bar" role="img" aria-label="5등급제 등급 분포: 1등급 10퍼센트, 2등급 24퍼센트, 3등급 32퍼센트, 4등급 24퍼센트, 5등급 10퍼센트">
+          <span class="s1" style="width:10%">1</span>
+          <span class="s3" style="width:24%">2</span>
+          <span class="s5" style="width:32%">3</span>
+          <span class="s7" style="width:24%">4</span>
+          <span class="s9" style="width:10%">5</span>
+        </div>
+      </div>
+    </div>
+    <p class="tb-note">막대의 숫자는 등급, 너비는 해당 등급의 인원 비율입니다. 9등급제는 1~9등급, 5등급제는 1~5등급.</p>
+
+    <div class="kpi c3" style="margin-top:16px">
+      <div><b>1.08%</b><span>고1 누적 전 과목 1등급 비율</span></div>
+      <div><b>0.6%대</b><span>고2 1학기까지 3학기 연속 전 과목 1등급</span></div>
+      <div><b>52.0% vs 23.0%</b><span>주요 5과목 성취도 A 비율 — 특목·자사고 vs 일반고 (2026 고2 1학기)</span></div>
+    </div>
+    <p style="margin-top:14px">1등급 문턱이 4%에서 10%로 넓어졌지만, <strong>전 과목 1등급</strong>은 여전히 희소합니다. 고1 누적 전 과목 1등급은 1.08%, 고2 1학기까지 3학기 연속은 0.6%대입니다. 등급이 굵어질수록 ‘한 과목 1등급’의 가치는 낮아지고 ‘전 과목 1등급’의 가치는 높아지는 셈입니다.</p>
+
+    <h3><span class="n">7.4</span>현실적 해석 — ‘정시 파이터·자퇴 리셋’에 걸리는 제동</h3>
+    <p>정시에서도 학생부가 10~40% 반영되고, 수시 교과전형에서도 정성평가가 붙으면서 ‘내신을 포기하고 수능에만 집중하는’ 전략과 ‘자퇴 후 검정고시로 리셋하는’ 전략은 이전보다 불리해졌습니다. 다만 이미 선행 적용된 서·연·고 사례를 보면 <strong>정시 당락의 1순위는 여전히 수능</strong>입니다.</p>
+    <div class="note caution">
+      <b>변별이 결정되는 지점 —</b> 서울대(교과 40%)·중앙대(서류 33%)처럼 학생부 비중이 큰 대학, 그리고 <b>수능 동점권</b>에서 내신·출결·세특이 결정적 변별 요소로 작동합니다. ‘내신은 버린다’가 아니라 ‘내신은 수능을 이기는 카드가 아니라 동점을 가르는 카드’로 이해하는 편이 정확합니다.
+    </div>
+
+    <h3><span class="n">7.5</span>성취도 A와 학교별 시험 난이도 편차 구별법</h3>
+    <p><span class="term" data-term="성취도">성취도</span> A는 ‘1등급(10%) 안의 상위자’가 아니라, <strong>전체 수강생 중 <span class="term" data-term="원점수">원점수</span> 90점 이상이면 모두 받는 절대평가 점수</strong>입니다(80점대 B, 70점대 C, 60점대 D). 시험이 쉬우면 A가 90%도 가능하고, 어려우면 1등급을 받아도 80점대(B)가 나올 수 있습니다.</p>
+    <div class="grid g2">
+      <div class="panel">
+        <h4>예시 1 — 물시험</h4>
+        <p style="font-size:14px">성취도 A 비율 90%, 과목 평균 93점. 절대 기준을 거의 모두 통과했으므로 <strong>시험이 매우 쉬웠다</strong>고 판별합니다. 이 학교의 A는 대학 입장에서 변별 정보가 약합니다.</p>
+      </div>
+      <div class="panel">
+        <h4>예시 2 — 고평가</h4>
+        <p style="font-size:14px">과목 평균 55점인데 86점으로 B·1등급. 평균 대비 난도가 높았던 시험이므로 <strong>B가 다른 학교의 A보다 강한 신호</strong>가 될 수 있습니다.</p>
+      </div>
+    </div>
+
+    <h4 style="margin-top:18px">대학이 난이도 편차를 걸러내는 네 가지 장치</h4>
+    <ul class="num">
+      <li><strong>과목 평균 + 성취도(A~E) 분포표.</strong> A 비율과 평균을 함께 보면 시험 난도와 내신 부풀리기를 가려낼 수 있습니다.</li>
+      <li><strong>개설 과목의 수준과 세특의 깊이.</strong> 과학고의 심화교과 A와 일반고의 공통과목 쉬운 A는 같은 A가 아닙니다.</li>
+      <li><strong>수능 최저학력기준.</strong> 전국 단위 절대 검증 장치로, 학교 내 평가와 무관한 외부 기준입니다.</li>
+      <li><strong>면접.</strong> 학생부 기록의 실체를 확인하는 절차로, 서울·연·고 등에서 운영합니다.</li>
+    </ul>
+    <div class="note">
+      <b>고교 선택에 적용하면 —</b> 학교를 고를 때 ‘진학률’만 보지 말고 <b>과목별 성취도 분포와 평균</b>을 함께 확인하는 것이 좋습니다. 학교알리미의 교과별 성취도 자료로 ‘A가 몇 %인지, 평균이 몇 점인지’를 보면 그 학교의 내신이 대학에서 어떻게 읽힐지 가늠할 수 있습니다. 1등급 자리가 넓은 학교라도 A가 남발되면 그 A의 값은 떨어집니다.
+    </div>
+  </section>
+
+  <!-- ══════════ 부록 A ══════════ -->
+  <section id="glossary">
+    <div class="sec-head">
+      <div class="sec-num" style="font-size:22px;letter-spacing:-0.02em">부록</div>
+      <div>
+        <div class="sec-kicker">Appendix A · Glossary</div>
+        <h2>입시 용어 해설</h2>
+        <p>본문에 점선 밑줄로 표시된 용어의 전체 해설입니다. 본문에서는 마우스를 올리거나(모바일은 탭) 해당 용어를 눌러 같은 내용을 팝업으로 볼 수 있습니다.</p>
+      </div>
+    </div>
+    <p class="gl-hint">본문의 점선 밑줄 용어에 마우스를 올리거나 탭하면 설명이 뜹니다. ESC 키 또는 바깥을 누르면 닫힙니다.</p>
+
+    <dl class="glossary">
+      <div class="gl" data-g="수시" id="gl-susi">
+        <dt>수시<span class="en">Early Admission</span></dt>
+        <dd>고3 9월에 원서를 내고 수능 전후로 대학이 학생부·논술·실기 등으로 선발하는 전형. 한 학년도에 최대 6회 지원할 수 있습니다.</dd>
+      </div>
+      <div class="gl" data-g="정시" id="gl-jeongsi">
+        <dt>정시<span class="en">Regular Admission</span></dt>
+        <dd>수능 성적을 중심으로 1월 초에 원서를 내는 전형. 가·나·다군 각 1회, 최대 3회 지원합니다.</dd>
+      </div>
+      <div class="gl" data-g="추가모집" id="gl-chuga">
+        <dt>추가모집</dt>
+        <dd>정시 등록이 끝난 2월 하순에 미충원 인원을 채우는 마지막 절차. 수시·정시 미합격자나 정시 등록 포기자가 대상이며 횟수 제한이 없습니다.</dd>
+      </div>
+      <div class="gl" data-g="수시 납치" id="gl-napchi">
+        <dt>수시 납치</dt>
+        <dd>정시를 목표로 했는데 수시 하향·안정 지원에서 예상치 못하게 합격해, 등록 여부와 무관하게 정시 지원이 막히는 상황. 그래서 정시형 학생은 수시를 상향 위주로 씁니다.</dd>
+      </div>
+      <div class="gl" data-g="충원" id="gl-chungwon">
+        <dt>최초합격 · 충원합격</dt>
+        <dd>최초합격은 전형 결과 처음 발표되는 합격, 충원합격(추가합격)은 합격자가 등록을 포기해 생긴 결원을 채우는 합격입니다. 둘 다 정시 지원권을 소멸시킵니다.</dd>
+      </div>
+      <div class="gl" data-g="학종" id="gl-hakjong">
+        <dt>학생부종합전형(학종)</dt>
+        <dd>내신, 세특, 활동, 과목 선택 등을 정성적으로 평가하는 전형. 상위 11개 대학 수시에서 약 36%로 가장 큰 비중을 차지합니다.</dd>
+      </div>
+      <div class="gl" data-g="교과전형" id="gl-gyogwa">
+        <dt>학생부교과전형(교과전형)</dt>
+        <dd>교과 성적을 중심으로 선발하는 전형. 2028학년도부터 ‘내신 100%’ 방식이 폐지되고 세특·출결 정성평가가 합산됩니다.</dd>
+      </div>
+      <div class="gl" data-g="논술전형" id="gl-nonsul">
+        <dt>논술전형</dt>
+        <dd>대학별 논술고사 성적을 중심으로 선발하며 대부분 수능 최저학력기준을 적용합니다. 서울대를 제외한 상위 10개교가 운영합니다.</dd>
+      </div>
+      <div class="gl" data-g="세특" id="gl-setuk">
+        <dt>세특 (세부능력 및 특기사항)</dt>
+        <dd>학교생활기록부에서 과목별 수업 참여·탐구·수행 과정을 기록하는 칸. 블라인드 평가에서도 학교 유형과 학습 깊이를 드러내는 핵심 자료입니다.</dd>
+      </div>
+      <div class="gl" data-g="5등급제" id="gl-grade5">
+        <dt>내신 5등급제</dt>
+        <dd>2025년 고1부터 적용된 내신 등급제. 1등급 10%, 2등급 누적 34%, 3등급 누적 66%로 등급 폭이 넓어졌습니다.</dd>
+      </div>
+      <div class="gl" data-g="성취도" id="gl-seongchwi">
+        <dt>성취도(A~E)</dt>
+        <dd>석차등급과 별개인 절대평가 지표. 원점수 90점 이상 A, 80점대 B, 70점대 C, 60점대 D, 그 미만 E입니다.</dd>
+      </div>
+      <div class="gl" data-g="원점수" id="gl-wonjeom">
+        <dt>원점수 · 과목평균</dt>
+        <dd>원점수는 시험지에서 받은 실제 점수, 과목평균은 같은 과목 수강생 전체의 평균입니다. 두 값을 함께 봐야 시험 난이도를 알 수 있습니다.</dd>
+      </div>
+      <div class="gl" data-g="수능최저" id="gl-minimum">
+        <dt>수능 최저학력기준</dt>
+        <dd>수시 합격에 필요한 수능 등급 조건. 교과·논술 전형에 주로 적용되었으나 최근에는 일부 학종에도 신설되었습니다.</dd>
+      </div>
+      <div class="gl" data-g="지균" id="gl-jigyun">
+        <dt>지역균형전형(지균)</dt>
+        <dd>고교별 추천 인원을 기반으로 선발하는 전형. 서울대 지역균형의 강남 3구 비율이 약 3%로, 지역 격차를 완충하는 통로로 평가됩니다.</dd>
+      </div>
+      <div class="gl" data-g="블라인드" id="gl-blind">
+        <dt>고교 블라인드 평가</dt>
+        <dd>2021학년도부터 수시에서 출신 고교명을 가리고 평가하는 제도. 후광 차단이 취지이나, 학생부에 남는 학교 유형의 흔적은 가려지지 않습니다.</dd>
+      </div>
+      <div class="gl" data-g="자사고" id="gl-jasa">
+        <dt>자사고</dt>
+        <dd>자율형 사립고등학교. 교육과정과 선발을 자율적으로 운영하며, 미림여고는 2016년 자사고에서 일반고로 전환했습니다.</dd>
+      </div>
+      <div class="gl" data-g="특목고" id="gl-teukmok">
+        <dt>특목고</dt>
+        <dd>특수목적고등학교. 외국어·국제·과학·예술·체육 계열로 나뉘며, 해당 분야 교육과정을 특화 운영합니다.</dd>
+      </div>
+      <div class="gl" data-g="영재학교" id="gl-yeongjae">
+        <dt>영재학교</dt>
+        <dd>과학영재를 조기 발굴해 대학 수준 교육을 제공하는 학교. 조기졸업과 대학 조기진학이 가능하며, 서울대 수시 최초합격자 중 비율이 19.5%(2026)로 역대 최고입니다.</dd>
+      </div>
+      <div class="gl" data-g="자공고" id="gl-jagong">
+        <dt>자공고</dt>
+        <dd>자율형 공립고등학교. 공립이면서 교육과정 편성의 자율성을 부여받은 학교로, 당곡고가 해당합니다.</dd>
+      </div>
+      <div class="gl" data-g="과학중점" id="gl-gwahak">
+        <dt>과학중점학교</dt>
+        <dd>과학·수학 교과를 집중 편성해 운영하는 학교. 숭의여고가 과학중점학교로 분류됩니다.</dd>
+      </div>
+      <div class="gl" data-g="고교학점제" id="gl-hakjeom">
+        <dt>고교학점제</dt>
+        <dd>학생이 진로에 따라 과목을 선택해 이수 학점을 채우는 제도. 2025년 전면 시행되어 과목 선택권이 학교별로 큰 차이를 만듭니다.</dd>
+      </div>
+      <div class="gl" data-g="N수" id="gl-nsu">
+        <dt>N수</dt>
+        <dd>재수·삼수 등 고교 졸업 후 다시 수능을 보는 횟수를 뜻합니다. 정시 경쟁에서 N수생 합류는 체감 난도를 높이는 요인입니다.</dd>
+      </div>
+      <div class="gl" data-g="정시40" id="gl-40">
+        <dt>정시 40% 룰</dt>
+        <dd>2022학년도부터 상위 대학의 정시 선발 비중을 일정 수준 이상 유지하도록 한 기준. 2028 시행계획에서는 서울대·연세대·한양대 등이 30%대로 낮췄습니다.</dd>
+      </div>
+      <div class="gl" data-g="AP" id="gl-ap">
+        <dt>AP<span class="en">Advanced Placement</span></dt>
+        <dd>대학 수준의 과목을 고교에서 미리 이수하는 제도. 주로 과학고·영재학교에서 운영되어 학생부상 학교 유형을 드러내는 요소가 됩니다.</dd>
+      </div>
+      <div class="gl" data-g="R&amp;E" id="gl-re">
+        <dt>R&amp;E<span class="en">Research &amp; Education</span></dt>
+        <dd>연구·탐구 중심의 프로젝트형 교육 프로그램. 과학 계열 특목·영재학교의 대표 활동으로, 세특에 연구 과정이 상세히 남습니다.</dd>
+      </div>
+      <div class="gl" data-g="학군" id="gl-hakgun">
+        <dt>학군</dt>
+        <dd>고입 전기 선발에서 학교를 묶는 단위. 동작·관악은 9학군, 강남·서초는 8학군으로 불리며, 같은 학군 안에서 복수 지원이 가능합니다.</dd>
+      </div>
+    </dl>
   </section>
 
 </main>
@@ -907,42 +1253,185 @@ footer li{margin-bottom:4px}
   <div class="wrap">
     <h5>자료 기준과 한계</h5>
     <ul>
-      <li>학교 규모·진학률·학업중단율 등은 <b>2026년 학교알리미 공시</b> 및 각 학교 교육과정 편성 자료를 기준으로 정리했습니다.</li>
-      <li>1등급 자리 수는 학년 인원의 10%로 계산한 <b>추정치</b>이며, 실제 등급 인원은 학교별 동석차 처리 방식에 따라 달라질 수 있습니다.</li>
-      <li>대학별 선발 비율·반영 비율은 <b>2028학년도 대입 시행계획</b> 기준이며, 최종 확정은 각 대학 모집요강으로 확인해야 합니다.</li>
+      <li>학교 규모·진학률·학업중단율 등은 <strong>2026년 학교알리미 공시</strong> 및 각 학교 교육과정 편성 자료를 기준으로 정리했습니다.</li>
+      <li>1등급 자리 수는 학년 인원의 10%로 계산한 <strong>추정치</strong>이며, 실제 등급 인원은 학교별 동석차 처리 방식에 따라 달라질 수 있습니다.</li>
+      <li>대학별 선발 비율·반영 비율은 <strong>2028학년도 대입 시행계획</strong>, 일정은 <strong>대교협 확정안</strong> 기준이며, 최종 확정은 각 대학 모집요강으로 확인해야 합니다.</li>
+      <li>지역 분포·블라인드 관련 수치는 2026년 공시와 국정감사 제출 자료를 인용한 것이며, 집계 기준(전체 신입생 / 최종등록 / 최초합격)이 지표마다 다릅니다.</li>
       <li>학군·배정 방식과 신설교(흑석고) 운영은 교육청 발표에 따라 바뀔 수 있습니다.</li>
     </ul>
     <div class="foot-line">
-      <span>동작·관악 고입과 2028 대입 분석 보고서 · 2026년 11월 29일 작성</span>
-      <span>대상: 2029년 고교 입학 · 2028 대입 개편 적용 세대</span>
+      <span>동작·관악 고입과 2028 대입 개편 분석 보고서 · 제2판 · 2026년 11월 30일</span>
+      <span>ADM-2026-1130-02 · 대상: 2029년 고교 입학 · 2032학년도 대입</span>
     </div>
   </div>
 </footer>
 
+</div>
+
+<div class="print-run top" aria-hidden="true">
+  <span>동작·관악 고입과 2028 대입 개편 분석 보고서 · 제2판</span>
+  <span>ADM-2026-1130-02</span>
+</div>
+<div class="print-run bot" aria-hidden="true">
+  <span>기준 시점 2026. 11. 30. · 2028 대입 개편 적용 세대</span>
+  <span>이승원</span>
+</div>
+
 <script>
-(function(){
-  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a[href^="#"]'));
-  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
-  function setActive(){
-    var y = window.scrollY + 110, idx = 0;
-    for (var i = 0; i < sections.length; i++){
+(function () {
+  'use strict';
+
+  /* ── 목차 활성 표시 ── */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+
+  function setActive() {
+    var y = window.scrollY + 90;
+    var idx = 0;
+    for (var i = 0; i < sections.length; i++) {
       if (sections[i] && sections[i].offsetTop <= y) idx = i;
     }
-    links.forEach(function(a, i){ a.setAttribute('aria-current', i === idx ? 'true' : 'false'); });
+    links.forEach(function (a, i) {
+      a.setAttribute('aria-current', i === idx ? 'true' : 'false');
+    });
   }
   var ticking = false;
-  window.addEventListener('scroll', function(){
-    if (!ticking){ ticking = true; requestAnimationFrame(function(){ setActive(); ticking = false; }); }
-  }, {passive:true});
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(function () { setActive(); ticking = false; });
+    }
+  }, { passive: true });
   setActive();
-  // keep the active TOC item visible on narrow screens
-  links.forEach(function(a){
-    a.addEventListener('click', function(){
-      setTimeout(function(){
-        if (a.scrollIntoView) a.scrollIntoView({block:'nearest', inline:'center'});
+
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      setTimeout(function () {
+        if (a.scrollIntoView) a.scrollIntoView({ block: 'nearest', inline: 'center' });
       }, 60);
     });
   });
+
+  /* ── 용어 팝업 ── */
+  var tip = document.createElement('div');
+  tip.className = 'term-tip';
+  tip.id = 'term-tip';
+  tip.setAttribute('role', 'tooltip');
+  tip.hidden = true;
+  var tipHead = document.createElement('b');
+  tipHead.className = 'term-tip-h';
+  var tipBody = document.createElement('span');
+  tipBody.className = 'term-tip-b';
+  tip.appendChild(tipHead);
+  tip.appendChild(tipBody);
+  document.body.appendChild(tip);
+
+  var defs = {};
+  Array.prototype.forEach.call(document.querySelectorAll('.glossary [data-g]'), function (node) {
+    var dt = node.querySelector('dt');
+    var dd = node.querySelector('dd');
+    if (dd) defs[node.getAttribute('data-g')] = dd.innerHTML;
+    if (dt) defs[node.getAttribute('data-g') + '::name'] = dt.textContent.replace(/\s+/g, ' ').trim();
+  });
+
+  var current = null;
+  var pinned = false;
+
+  function place(el) {
+    var r = el.getBoundingClientRect();
+    var vw = document.documentElement.clientWidth;
+    var vh = document.documentElement.clientHeight;
+    var tw = tip.offsetWidth;
+    var th = tip.offsetHeight;
+    var gap = 10;
+    var left = r.left + (r.width / 2) - (tw / 2);
+    var maxLeft = vw - tw - 12;
+    if (left > maxLeft) left = maxLeft;
+    if (left < 12) left = 12;
+    var top = r.bottom + gap;
+    var above = r.top - th - gap;
+    if (top + th > vh - 12) {
+      top = (above > 12) ? above : Math.max(12, vh - th - 12);
+    }
+    tip.style.left = Math.round(left) + 'px';
+    tip.style.top = Math.round(top) + 'px';
+  }
+
+  function show(el) {
+    var key = el.getAttribute('data-term');
+    var body = defs[key] || el.getAttribute('data-def');
+    if (!body) return;
+    tipHead.textContent = el.getAttribute('data-label') || el.textContent.replace(/\s+/g, ' ').trim();
+    tipBody.innerHTML = body;
+    tip.style.visibility = 'hidden';
+    tip.hidden = false;
+    place(el);
+    tip.style.visibility = '';
+    el.setAttribute('aria-expanded', 'true');
+    current = el;
+  }
+
+  function hide() {
+    if (current) current.setAttribute('aria-expanded', 'false');
+    tip.hidden = true;
+    current = null;
+  }
+
+  var terms = Array.prototype.slice.call(document.querySelectorAll('.term'));
+  terms.forEach(function (el) {
+    el.setAttribute('tabindex', '0');
+    el.setAttribute('role', 'button');
+    el.setAttribute('aria-expanded', 'false');
+    el.setAttribute('aria-describedby', 'term-tip');
+
+    el.addEventListener('mouseenter', function () {
+      if (!pinned) show(el);
+    });
+    el.addEventListener('mouseleave', function () {
+      if (!pinned && el === current) hide();
+    });
+    el.addEventListener('focus', function () {
+      if (!pinned) show(el);
+    });
+    el.addEventListener('blur', function () {
+      if (!pinned && el === current) hide();
+    });
+    el.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      if (pinned && current === el) {
+        pinned = false;
+        hide();
+      } else {
+        pinned = true;
+        show(el);
+      }
+    });
+    el.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter' || ev.key === ' ') {
+        ev.preventDefault();
+        el.click();
+      }
+    });
+  });
+
+  document.addEventListener('click', function () {
+    if (pinned) { pinned = false; hide(); }
+  });
+
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' || ev.key === 'Esc' || ev.keyCode === 27) {
+      pinned = false;
+      hide();
+    }
+  });
+
+  window.addEventListener('resize', function () { if (current) place(current); });
+  window.addEventListener('scroll', function () {
+    if (!current) return;
+    if (pinned) place(current);
+    else hide();
+  }, { passive: true });
 })();
 </script>
 </body>
